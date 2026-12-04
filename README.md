@@ -14,11 +14,11 @@
 
 **OBSERVE. CORRELATE. VERIFY.**
 
-[Visão geral](#visão-geral) · [Instalação](#instalação) · [Arquitetura](#arquitetura) · [Segurança](#segurança-e-privacidade) · [Testes](#testes)
+[Visão geral](#visão-geral) · [Instalação](#instalação) · [Arquitetura](#arquitetura) · [Segurança](#segurança-e-privacidade) · [Testes](#testes) · [English](#english-guide)
 
 </div>
 
-> **Estado do repositório:** apresentação inicial publicada. A importação do código-fonte organizado ainda está pendente; os comandos abaixo documentam a estrutura preparada, não uma instalação disponível neste repositório neste momento.
+> **Disponibilidade:** a instalação exige que `app/`, `installer/` e `requirements.txt` estejam presentes no repositório. Se apenas o README e o banner estiverem visíveis, a importação do código ainda está pendente.
 
 ---
 
@@ -46,7 +46,7 @@ Os módulos de consulta e revisão manual existentes devem ser usados somente pa
 
 Ambientes previstos pelo projeto: Arch Linux e derivados, Debian/Ubuntu e derivados, Android/Termux. O funcionamento em cada distribuição depende da disponibilidade das dependências. Python 3.10+ é recomendado.
 
-**Após a importação do código-fonte (ambiente virtual recomendado):**
+**Com o código-fonte presente (ambiente virtual recomendado):**
 
 ```bash
 git clone https://github.com/corujareal/investigador.git
@@ -133,6 +133,62 @@ bash -n installer/uninstall.sh
 ```
 
 A suíte existente inclui testes de normalização, provedores, persistência, cache, triagem, correlação e proteção SSRF. A reorganização foi verificada estaticamente; a execução e a instalação real ainda não foram validadas nesta revisão.
+
+## English guide
+
+Investigador 2.6.0 is a local web application for open-source intelligence (OSINT), authorized asset inventory and exposure review. It combines a FastAPI backend, SQLite persistence and a browser-based HTML/CSS/JavaScript interface. The application is intended for single-user, local research and authorized security assessments.
+
+### Features
+
+| Component | Purpose |
+| --- | --- |
+| Dashboard | Overview of research activity and indicators |
+| Website OSINT | DNS, WHOIS/RDAP, technology identification and subdomains |
+| Attack surface | Asset inventory, relationships and provider status |
+| Findings | Manual review, evidence recording and triage |
+| History | Previous analyses and comparisons |
+| Reports | JSON, CSV, HTML and PDF export |
+| Settings | Themes, cache and collection preferences |
+
+Automated indications require manual verification. A potential finding is not necessarily a confirmed vulnerability.
+
+### Installation and first run
+
+The commands below require the source files (`app/`, `installer/` and `requirements.txt`) to be present in the repository. If only the README and banner are visible, the source import is not yet complete.
+
+Python 3.10+ is recommended. Arch-based and Debian-based Linux systems and Android/Termux are intended environments; actual compatibility depends on available packages and has not been fully runtime-tested in this release.
+
+```bash
+git clone https://github.com/corujareal/investigador.git
+cd investigador
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m app.run --no-browser
+```
+
+Open the local URL printed by the launcher, normally `http://127.0.0.1:8765`. Press Ctrl+C to stop the server. The launcher can select a different available port.
+
+The optional installer (`bash installer/install.sh`) registers the `investigador` command. Review the installer before running it; it can install packages, change PATH and configure Docker/SearXNG. Do not run the entire installer as root. The manual virtual-environment route keeps the system Python separate.
+
+### Architecture
+
+- `app/`: FastAPI backend, routing, configuration, modules and SQLite.
+- `app/static/`: browser interface; no frontend build step.
+- `app/data/`: runtime reference data.
+- `app/tests/`: automated backend tests.
+- `installer/`: installation and removal scripts.
+- `docs/`: technical documentation and history.
+
+The installed application's code and user data are separated under `~/.local/share/investigador/`. Back up relevant data before uninstalling.
+
+### Privacy, scope and validation
+
+Keep the server bound to loopback; it is not designed as an authenticated, public multi-user service. External providers can receive query information. Use only assets you own or are authorized to assess, respect personal privacy, and review the collected data before sharing reports. Do not publish credentials, private research results or personal datasets.
+
+After source import, install development dependencies and run the existing test suite with `python -m pytest app/tests/ -v`. Static syntax checks were performed during reorganization; full runtime and real installation validation remain pending.
+
+---
 
 ## ![06](https://img.shields.io/badge/06-IDENTITY-C40233?style=for-the-badge&labelColor=101010)
 
