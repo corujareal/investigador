@@ -7,20 +7,26 @@
 **Local OSINT & External Exposure Intelligence**
 
 ![Version](https://img.shields.io/badge/version-2.6.0-C40233?style=for-the-badge&labelColor=101010)
-![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=C40233)
-![FastAPI](https://img.shields.io/badge/FastAPI-101010?style=for-the-badge&logo=fastapi&logoColor=C40233)
-![SQLite](https://img.shields.io/badge/SQLite-101010?style=for-the-badge&logo=sqlite&logoColor=C40233)
+![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=EF365B)
+![FastAPI](https://img.shields.io/badge/FastAPI-101010?style=for-the-badge&logo=fastapi&logoColor=EF365B)
+![SQLite](https://img.shields.io/badge/SQLite-101010?style=for-the-badge&logo=sqlite&logoColor=EF365B)
 ![Local](https://img.shields.io/badge/Local--first-C40233?style=for-the-badge&labelColor=101010)
 
 **OBSERVE. CORRELATE. VERIFY.**
 
 [Visão geral](#visão-geral) · [Instalação](#instalação) · [Arquitetura](#arquitetura) · [Segurança](#segurança-e-privacidade) · [Testes](#testes) · [English](#english-guide)
 
+[![PORTUGUÊS](https://img.shields.io/badge/PORTUGU%C3%8AS-C40233?style=for-the-badge&labelColor=101014)](#visão-geral) [![ENGLISH](https://img.shields.io/badge/ENGLISH-C40233?style=for-the-badge&labelColor=101014)](#english-guide) [![PROFILE](https://img.shields.io/badge/PROFILE-C40233?style=for-the-badge&labelColor=101014)](https://github.com/corujareal)
+
 </div>
 
-> **Disponibilidade:** a instalação exige que `app/`, `installer/` e `requirements.txt` estejam presentes no repositório. Se apenas o README e o banner estiverem visíveis, a importação do código ainda está pendente.
+> **OSINT** — Local OSINT and authorized exposure review / Inteligência de fontes abertas e revisão de exposição.
+
+> **Disponibilidade:** o código-fonte está publicado neste repositório. A instalação exige as dependências descritas abaixo; consulte os limites de compatibilidade e validação.
 
 ---
+
+![Português — documentação](assets/section-pt.svg)
 
 ## ![01](https://img.shields.io/badge/01-OVERVIEW-C40233?style=for-the-badge&labelColor=101010)
 
@@ -46,7 +52,7 @@ Os módulos de consulta e revisão manual existentes devem ser usados somente pa
 
 Ambientes previstos pelo projeto: Arch Linux e derivados, Debian/Ubuntu e derivados, Android/Termux. O funcionamento em cada distribuição depende da disponibilidade das dependências. Python 3.10+ é recomendado.
 
-**Com o código-fonte presente (ambiente virtual recomendado):**
+**Ambiente virtual recomendado:**
 
 ```bash
 git clone https://github.com/corujareal/investigador.git
@@ -123,7 +129,7 @@ O instalador separa código (`~/.local/share/investigador/opt`) e dados (`~/.loc
 
 ### Testes
 
-Após importar o código, em ambiente virtual isolado:
+Em ambiente virtual isolado:
 
 ```bash
 python -m pip install -r requirements-dev.txt
@@ -135,6 +141,8 @@ bash -n installer/uninstall.sh
 A suíte existente inclui testes de normalização, provedores, persistência, cache, triagem, correlação e proteção SSRF. A reorganização foi verificada estaticamente; a execução e a instalação real ainda não foram validadas nesta revisão.
 
 ## English guide
+
+![English — documentation](assets/section-en.svg)
 
 Investigador 2.6.0 is a local web application for open-source intelligence (OSINT), authorized asset inventory and exposure review. It combines a FastAPI backend, SQLite persistence and a browser-based HTML/CSS/JavaScript interface. The application is intended for single-user, local research and authorized security assessments.
 
@@ -154,7 +162,7 @@ Automated indications require manual verification. A potential finding is not ne
 
 ### Installation and first run
 
-The commands below require the source files (`app/`, `installer/` and `requirements.txt`) to be present in the repository. If only the README and banner are visible, the source import is not yet complete.
+The source files are published in this repository. Follow the dependency and environment requirements below.
 
 Python 3.10+ is recommended. Arch-based and Debian-based Linux systems and Android/Termux are intended environments; actual compatibility depends on available packages and has not been fully runtime-tested in this release.
 
@@ -186,7 +194,7 @@ The installed application's code and user data are separated under `~/.local/sha
 
 Keep the server bound to loopback; it is not designed as an authenticated, public multi-user service. External providers can receive query information. Use only assets you own or are authorized to assess, respect personal privacy, and review the collected data before sharing reports. Do not publish credentials, private research results or personal datasets.
 
-After source import, install development dependencies and run the existing test suite with `python -m pytest app/tests/ -v`. Static syntax checks were performed during reorganization; full runtime and real installation validation remain pending.
+Install development dependencies and run the existing test suite with `python -m pytest app/tests/ -v`. Static syntax checks were performed during reorganization; full runtime and real installation validation remain pending.
 
 ---
 
@@ -201,5 +209,13 @@ Propriedade de Tandai Security, conforme atribuição presente na versão origin
 [corujareal](https://github.com/corujareal) · [RavenEye](https://github.com/corujareal/Raven-Eye) · [NETSENTINEL](https://github.com/corujareal/NETSENTINEL)
 
 ![EOF](https://img.shields.io/badge/CASE-CLOSED-C40233?style=for-the-badge&labelColor=101010)
+
+</div>
+
+<div align="center">
+
+[![Coruja — Observe. Understand. Adapt.](assets/footer.svg)](https://github.com/corujareal)
+
+[Back to top / Voltar ao início](#readme)
 
 </div>
