@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="purple">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investigador — OSINT Platform</title>
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<link rel="stylesheet" href="/assets/css/themes.css">
+<link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">
+        <img class="brand-emblem" src="/assets/img/tandai-security-mark.png" alt="Emblema Tandai Security" width="36" height="36" />
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">investigador</span>
+        <span class="brand-tag">osint local platform</span>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" data-view="dashboard">
+        <span class="nav-icon">◈</span> Dashboard
+      </button>
+      <button class="nav-item" data-view="website">
+        <span class="nav-icon">◎</span> Website OSINT
+      </button>
+      <button class="nav-item" data-view="attacksurface">
+        <span class="nav-icon">◈</span> Attack Surface
+      </button>
+      <button class="nav-item" data-view="person">
+        <span class="nav-icon">◐</span> Person OSINT
+      </button>
+      <button class="nav-item" data-view="manual">
+        <span class="nav-icon">✎</span> Modo Manual
+      </button>
+      <button class="nav-item" data-view="dorks">
+        <span class="nav-icon">▤</span> Dork Manager
+      </button>
+      <button class="nav-item" data-view="history">
+        <span class="nav-icon">◷</span> Histórico
+      </button>
+      <button class="nav-item" data-view="settings">
+        <span class="nav-icon">⚙</span> Configurações
+      </button>
+      <button class="nav-item" data-view="credits">
+        <span class="nav-icon" aria-hidden="true">©</span> Créditos
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="status-dot" id="server-status-dot"></div>
+      <span id="server-status-text">conectando...</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-target" id="topbar-target">Nenhum alvo carregado</div>
+      <div class="global-search" id="global-search">
+        <input type="text" id="global-search-input" placeholder="Buscar domínio, ativo ou achado..." autocomplete="off" />
+        <div class="global-search-results" id="global-search-results"></div>
+      </div>
+      <div class="topbar-actions">
+        <div class="theme-switch" id="theme-switch">
+          <button data-theme-btn="purple" class="theme-dot theme-purple" title="Preto + Roxo"></button>
+          <button data-theme-btn="green" class="theme-dot theme-green" title="Preto + Verde"></button>
+          <button data-theme-btn="red" class="theme-dot theme-red" title="Preto + Vermelho"></button>
+          <button data-theme-btn="yellow" class="theme-dot theme-yellow" title="Preto + Amarelo"></button>
+          <button data-theme-btn="cyan" class="theme-dot theme-cyan" title="Preto + Ciano"></button>
+          <button data-theme-btn="orange" class="theme-dot theme-orange" title="Preto + Laranja"></button>
+          <button data-theme-btn="pink" class="theme-dot theme-pink" title="Preto + Rosa"></button>
+          <button data-theme-btn="blue" class="theme-dot theme-blue" title="Preto + Azul"></button>
+        </div>
+      </div>
+    </header>
+
+    <section class="view-container" id="view-container">
+      <!-- views são injetadas dinamicamente pelo app.js -->
+    </section>
+  </main>
+</div>
+
+<div class="scroll-rail" id="scroll-rail">
+  <button id="scroll-rail-up" class="scroll-rail-arrow" title="Rolar para cima">▲</button>
+  <div class="scroll-rail-track" id="scroll-rail-track">
+    <div class="scroll-rail-thumb" id="scroll-rail-thumb"></div>
+  </div>
+  <button id="scroll-rail-down" class="scroll-rail-arrow" title="Rolar para baixo">▼</button>
+</div>
+
+<div class="toast-stack" id="toast-stack"></div>
+
+<script src="/assets/js/api.js"></script>
+<script src="/assets/js/charts.js"></script>
+<script src="/assets/js/assetgraph.js"></script>
+<script src="/assets/js/dashboard.js"></script>
+<script src="/assets/js/website.js"></script>
+<script src="/assets/js/attacksurface.js"></script>
+<script src="/assets/js/person.js"></script>
+<script src="/assets/js/manual.js"></script>
+<script src="/assets/js/dorkmanager.js"></script>
+<script src="/assets/js/history.js"></script>
+<script src="/assets/js/settingsview.js"></script>
+<script src="/assets/js/credits.js"></script>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>

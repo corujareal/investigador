@@ -1,0 +1,812 @@
+[
+  {
+    "id": "CLOU-8bcac5987d",
+    "category": "cloud",
+    "name": "Recursos em s3.amazonaws.com associados ao domínio",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\"",
+    "description": "Bucket Amazon S3 potencialmente associado ao domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-fb694398db",
+    "category": "cloud",
+    "name": "s3.amazonaws.com — \"backup\"",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\" \"backup\"",
+    "description": "Bucket Amazon S3 contendo referência a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-4087af0c3c",
+    "category": "cloud",
+    "name": "s3.amazonaws.com — \"config\"",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\" \"config\"",
+    "description": "Bucket Amazon S3 contendo referência a \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-9e64ce0069",
+    "category": "cloud",
+    "name": "s3.amazonaws.com — \"private\"",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\" \"private\"",
+    "description": "Bucket Amazon S3 contendo referência a \"private\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-01b150877e",
+    "category": "cloud",
+    "name": "s3.amazonaws.com — \"confidential\"",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\" \"confidential\"",
+    "description": "Bucket Amazon S3 contendo referência a \"confidential\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-9f947bb4db",
+    "category": "cloud",
+    "name": "s3.amazonaws.com — \"database\"",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\" \"database\"",
+    "description": "Bucket Amazon S3 contendo referência a \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-b3a20ef1ba",
+    "category": "cloud",
+    "name": "s3.amazonaws.com — \"export\"",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\" \"export\"",
+    "description": "Bucket Amazon S3 contendo referência a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-d12533e7db",
+    "category": "cloud",
+    "name": "s3.amazonaws.com — \"internal\"",
+    "template": "site:s3.amazonaws.com \"{DOMAIN}\" \"internal\"",
+    "description": "Bucket Amazon S3 contendo referência a \"internal\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "s3.amazonaws.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-095f149894",
+    "category": "cloud",
+    "name": "Recursos em storage.googleapis.com associados ao domínio",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\"",
+    "description": "Bucket Google Cloud Storage potencialmente associado ao domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-7506813da3",
+    "category": "cloud",
+    "name": "storage.googleapis.com — \"backup\"",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\" \"backup\"",
+    "description": "Bucket Google Cloud Storage contendo referência a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-ee01064582",
+    "category": "cloud",
+    "name": "storage.googleapis.com — \"config\"",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\" \"config\"",
+    "description": "Bucket Google Cloud Storage contendo referência a \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-a2271fabcb",
+    "category": "cloud",
+    "name": "storage.googleapis.com — \"private\"",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\" \"private\"",
+    "description": "Bucket Google Cloud Storage contendo referência a \"private\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-fb4824f9c7",
+    "category": "cloud",
+    "name": "storage.googleapis.com — \"confidential\"",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\" \"confidential\"",
+    "description": "Bucket Google Cloud Storage contendo referência a \"confidential\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-d66e026d3a",
+    "category": "cloud",
+    "name": "storage.googleapis.com — \"database\"",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\" \"database\"",
+    "description": "Bucket Google Cloud Storage contendo referência a \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-1ea869ec1b",
+    "category": "cloud",
+    "name": "storage.googleapis.com — \"export\"",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\" \"export\"",
+    "description": "Bucket Google Cloud Storage contendo referência a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-07496f224f",
+    "category": "cloud",
+    "name": "storage.googleapis.com — \"internal\"",
+    "template": "site:storage.googleapis.com \"{DOMAIN}\" \"internal\"",
+    "description": "Bucket Google Cloud Storage contendo referência a \"internal\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "storage.googleapis.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-ef2b34f14b",
+    "category": "cloud",
+    "name": "Recursos em blob.core.windows.net associados ao domínio",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\"",
+    "description": "Blob Storage do Azure potencialmente associado ao domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-bbd2a4d54e",
+    "category": "cloud",
+    "name": "blob.core.windows.net — \"backup\"",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\" \"backup\"",
+    "description": "Blob Storage do Azure contendo referência a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-8a71edb25e",
+    "category": "cloud",
+    "name": "blob.core.windows.net — \"config\"",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\" \"config\"",
+    "description": "Blob Storage do Azure contendo referência a \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-b88747aef8",
+    "category": "cloud",
+    "name": "blob.core.windows.net — \"private\"",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\" \"private\"",
+    "description": "Blob Storage do Azure contendo referência a \"private\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-55cc26b1af",
+    "category": "cloud",
+    "name": "blob.core.windows.net — \"confidential\"",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\" \"confidential\"",
+    "description": "Blob Storage do Azure contendo referência a \"confidential\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-03f9353580",
+    "category": "cloud",
+    "name": "blob.core.windows.net — \"database\"",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\" \"database\"",
+    "description": "Blob Storage do Azure contendo referência a \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-62346a59a9",
+    "category": "cloud",
+    "name": "blob.core.windows.net — \"export\"",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\" \"export\"",
+    "description": "Blob Storage do Azure contendo referência a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-f6cef24f3e",
+    "category": "cloud",
+    "name": "blob.core.windows.net — \"internal\"",
+    "template": "site:blob.core.windows.net \"{DOMAIN}\" \"internal\"",
+    "description": "Blob Storage do Azure contendo referência a \"internal\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "blob.core.windows.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-412bfbbfa0",
+    "category": "cloud",
+    "name": "Recursos em digitaloceanspaces.com associados ao domínio",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\"",
+    "description": "DigitalOcean Spaces potencialmente associado ao domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-93ada17cfe",
+    "category": "cloud",
+    "name": "digitaloceanspaces.com — \"backup\"",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\" \"backup\"",
+    "description": "DigitalOcean Spaces contendo referência a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-f042d9bb4f",
+    "category": "cloud",
+    "name": "digitaloceanspaces.com — \"config\"",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\" \"config\"",
+    "description": "DigitalOcean Spaces contendo referência a \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-371b6e908f",
+    "category": "cloud",
+    "name": "digitaloceanspaces.com — \"private\"",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\" \"private\"",
+    "description": "DigitalOcean Spaces contendo referência a \"private\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-8fad9683f7",
+    "category": "cloud",
+    "name": "digitaloceanspaces.com — \"confidential\"",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\" \"confidential\"",
+    "description": "DigitalOcean Spaces contendo referência a \"confidential\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-4b9f5cbe9a",
+    "category": "cloud",
+    "name": "digitaloceanspaces.com — \"database\"",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\" \"database\"",
+    "description": "DigitalOcean Spaces contendo referência a \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-eaf9afadd7",
+    "category": "cloud",
+    "name": "digitaloceanspaces.com — \"export\"",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\" \"export\"",
+    "description": "DigitalOcean Spaces contendo referência a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-b7e796ddfd",
+    "category": "cloud",
+    "name": "digitaloceanspaces.com — \"internal\"",
+    "template": "site:digitaloceanspaces.com \"{DOMAIN}\" \"internal\"",
+    "description": "DigitalOcean Spaces contendo referência a \"internal\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "digitaloceanspaces.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-a68a01371f",
+    "category": "cloud",
+    "name": "Recursos em firebaseio.com associados ao domínio",
+    "template": "site:firebaseio.com \"{DOMAIN}\"",
+    "description": "Banco de dados Firebase potencialmente associado ao domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "cloud",
+      "firebaseio.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-a599905cc6",
+    "category": "cloud",
+    "name": "firebaseio.com — \"backup\"",
+    "template": "site:firebaseio.com \"{DOMAIN}\" \"backup\"",
+    "description": "Banco de dados Firebase contendo referência a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "firebaseio.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-6846794835",
+    "category": "cloud",
+    "name": "firebaseio.com — \"config\"",
+    "template": "site:firebaseio.com \"{DOMAIN}\" \"config\"",
+    "description": "Banco de dados Firebase contendo referência a \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "firebaseio.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-ab310fca0b",
+    "category": "cloud",
+    "name": "firebaseio.com — \"private\"",
+    "template": "site:firebaseio.com \"{DOMAIN}\" \"private\"",
+    "description": "Banco de dados Firebase contendo referência a \"private\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "firebaseio.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-a4590e99c2",
+    "category": "cloud",
+    "name": "firebaseio.com — \"confidential\"",
+    "template": "site:firebaseio.com \"{DOMAIN}\" \"confidential\"",
+    "description": "Banco de dados Firebase contendo referência a \"confidential\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "firebaseio.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-54b27bf813",
+    "category": "cloud",
+    "name": "firebaseio.com — \"database\"",
+    "template": "site:firebaseio.com \"{DOMAIN}\" \"database\"",
+    "description": "Banco de dados Firebase contendo referência a \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "firebaseio.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-8824c2cf07",
+    "category": "cloud",
+    "name": "firebaseio.com — \"export\"",
+    "template": "site:firebaseio.com \"{DOMAIN}\" \"export\"",
+    "description": "Banco de dados Firebase contendo referência a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "firebaseio.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-5dbde65beb",
+    "category": "cloud",
+    "name": "firebaseio.com — \"internal\"",
+    "template": "site:firebaseio.com \"{DOMAIN}\" \"internal\"",
+    "description": "Banco de dados Firebase contendo referência a \"internal\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "firebaseio.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-9027e9c8ad",
+    "category": "cloud",
+    "name": "Recursos em herokuapp.com associados ao domínio",
+    "template": "site:herokuapp.com \"{DOMAIN}\"",
+    "description": "Aplicação hospedada na Heroku potencialmente associado ao domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "cloud",
+      "herokuapp.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-0c52cf38cf",
+    "category": "cloud",
+    "name": "herokuapp.com — \"backup\"",
+    "template": "site:herokuapp.com \"{DOMAIN}\" \"backup\"",
+    "description": "Aplicação hospedada na Heroku contendo referência a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "herokuapp.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-edb51433a5",
+    "category": "cloud",
+    "name": "herokuapp.com — \"config\"",
+    "template": "site:herokuapp.com \"{DOMAIN}\" \"config\"",
+    "description": "Aplicação hospedada na Heroku contendo referência a \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "herokuapp.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-6b9e4fde15",
+    "category": "cloud",
+    "name": "herokuapp.com — \"private\"",
+    "template": "site:herokuapp.com \"{DOMAIN}\" \"private\"",
+    "description": "Aplicação hospedada na Heroku contendo referência a \"private\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "herokuapp.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-bc64c79acd",
+    "category": "cloud",
+    "name": "herokuapp.com — \"confidential\"",
+    "template": "site:herokuapp.com \"{DOMAIN}\" \"confidential\"",
+    "description": "Aplicação hospedada na Heroku contendo referência a \"confidential\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "herokuapp.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-a349ebc112",
+    "category": "cloud",
+    "name": "herokuapp.com — \"database\"",
+    "template": "site:herokuapp.com \"{DOMAIN}\" \"database\"",
+    "description": "Aplicação hospedada na Heroku contendo referência a \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "herokuapp.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-d7494c6cf1",
+    "category": "cloud",
+    "name": "herokuapp.com — \"export\"",
+    "template": "site:herokuapp.com \"{DOMAIN}\" \"export\"",
+    "description": "Aplicação hospedada na Heroku contendo referência a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "herokuapp.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CLOU-f77e6039c3",
+    "category": "cloud",
+    "name": "herokuapp.com — \"internal\"",
+    "template": "site:herokuapp.com \"{DOMAIN}\" \"internal\"",
+    "description": "Aplicação hospedada na Heroku contendo referência a \"internal\".",
+    "severity": "HIGH",
+    "tags": [
+      "cloud",
+      "herokuapp.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

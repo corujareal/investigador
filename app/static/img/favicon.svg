@@ -1,0 +1,37 @@
+<svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b388ff"/>
+      <stop offset="100%" stop-color="#9152ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="72" height="72" rx="14" fill="url(#grad)"/>
+  <g transform="translate(16,16)">
+    <!-- anel de retícula externo (estilo radar/mira) -->
+    <circle cx="16" cy="16" r="14.5" fill="none" stroke="#060608" stroke-width="0.9" stroke-dasharray="2.3 3.4" opacity="0.55"/>
+    <line x1="16" y1="-1" x2="16" y2="2.6" stroke="#060608" stroke-width="1.1" opacity="0.6"/>
+    <line x1="16" y1="29.4" x2="16" y2="33" stroke="#060608" stroke-width="1.1" opacity="0.6"/>
+    <line x1="-1" y1="16" x2="2.6" y2="16" stroke="#060608" stroke-width="1.1" opacity="0.6"/>
+    <line x1="29.4" y1="16" x2="33" y2="16" stroke="#060608" stroke-width="1.1" opacity="0.6"/>
+
+    <!-- lente -->
+    <circle cx="16" cy="16" r="10.5" fill="none" stroke="#060608" stroke-width="3.2"/>
+    <line x1="23.4" y1="23.4" x2="34.5" y2="34.5" stroke="#060608" stroke-width="4.2" stroke-linecap="round"/>
+
+    <!-- grafo de dados dentro da lente -->
+    <g stroke="#060608" stroke-width="1.1" opacity="0.9">
+      <line x1="11" y1="12" x2="19.5" y2="10.5"/>
+      <line x1="19.5" y1="10.5" x2="20.5" y2="18.5"/>
+      <line x1="20.5" y1="18.5" x2="11.5" y2="20.5"/>
+      <line x1="11.5" y1="20.5" x2="11" y2="12"/>
+      <line x1="11" y1="12" x2="20.5" y2="18.5"/>
+    </g>
+    <g fill="#060608">
+      <circle cx="11" cy="12" r="1.7"/>
+      <circle cx="19.5" cy="10.5" r="1.7"/>
+      <circle cx="20.5" cy="18.5" r="1.7"/>
+      <circle cx="11.5" cy="20.5" r="1.7"/>
+      <circle cx="16" cy="16" r="1.1"/>
+    </g>
+  </g>
+</svg>

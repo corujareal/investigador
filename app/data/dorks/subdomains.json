@@ -1,0 +1,34 @@
+[
+  {
+    "id": "SUBD-3650f7434f",
+    "category": "subdomains",
+    "name": "Subdomínios indexados (busca ampla)",
+    "template": "site:*.{DOMAIN}",
+    "description": "Busca ampla por subdomínios indexados. Complementa a descoberta via Certificate Transparency.",
+    "severity": "INFO",
+    "tags": [
+      "subdomains",
+      "discovery"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "SUBD-c76840cb76",
+    "category": "subdomains",
+    "name": "Subdomínios indexados excluindo www",
+    "template": "site:*.{DOMAIN} -site:www.{DOMAIN}",
+    "description": "Busca por subdomínios indexados diferentes do www.",
+    "severity": "INFO",
+    "tags": [
+      "subdomains",
+      "discovery"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "total": 5182,
+  "by_category": {
+    "exposure": 798,
+    "files": 2484,
+    "documents": 105,
+    "credentials": 106,
+    "repositories": 305,
+    "paste-sites": 165,
+    "cloud": 48,
+    "cloud-secrets": 20,
+    "directories": 756,
+    "technology": 38,
+    "vulnerabilities": 15,
+    "subdomains": 2,
+    "backups": 154,
+    "configuration": 135,
+    "logs": 21,
+    "indexes": 30
+  }
+}

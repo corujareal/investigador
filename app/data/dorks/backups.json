@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "BACK-d5d5be2fbd",
+    "category": "backups",
+    "name": "Backup .zip indexado",
+    "template": "site:{DOMAIN} filetype:zip",
+    "description": "Localizar arquivos de backup .zip indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-80bf3e9f36",
+    "category": "backups",
+    "name": ".zip — \"backup\"",
+    "template": "site:{DOMAIN} filetype:zip \"backup\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-0231962bda",
+    "category": "backups",
+    "name": ".zip — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:zip \"database dump\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-7b407aa6a0",
+    "category": "backups",
+    "name": ".zip — \"old\"",
+    "template": "site:{DOMAIN} filetype:zip \"old\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-1845149997",
+    "category": "backups",
+    "name": ".zip — \"archive\"",
+    "template": "site:{DOMAIN} filetype:zip \"archive\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b5c4aa29b6",
+    "category": "backups",
+    "name": ".zip — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:zip \"full backup\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-3b740eefed",
+    "category": "backups",
+    "name": ".zip — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:zip \"site backup\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-77ac429e5c",
+    "category": "backups",
+    "name": ".zip — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:zip \"db backup\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-3fe75a7355",
+    "category": "backups",
+    "name": ".zip — \"export\"",
+    "template": "site:{DOMAIN} filetype:zip \"export\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f3f7c8aace",
+    "category": "backups",
+    "name": ".zip — \"dump\"",
+    "template": "site:{DOMAIN} filetype:zip \"dump\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-e166ad1878",
+    "category": "backups",
+    "name": ".zip — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:zip \"snapshot\"",
+    "description": "Localizar arquivos .zip indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "zip",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-3fdf7bb30b",
+    "category": "backups",
+    "name": "Backup .rar indexado",
+    "template": "site:{DOMAIN} filetype:rar",
+    "description": "Localizar arquivos de backup .rar indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-7880f6a019",
+    "category": "backups",
+    "name": ".rar — \"backup\"",
+    "template": "site:{DOMAIN} filetype:rar \"backup\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-52742a5f17",
+    "category": "backups",
+    "name": ".rar — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:rar \"database dump\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c5b9c6c1df",
+    "category": "backups",
+    "name": ".rar — \"old\"",
+    "template": "site:{DOMAIN} filetype:rar \"old\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-fe573756f4",
+    "category": "backups",
+    "name": ".rar — \"archive\"",
+    "template": "site:{DOMAIN} filetype:rar \"archive\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-5b2cda6dfc",
+    "category": "backups",
+    "name": ".rar — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:rar \"full backup\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-3dd8f25d94",
+    "category": "backups",
+    "name": ".rar — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:rar \"site backup\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-9f56fb67ae",
+    "category": "backups",
+    "name": ".rar — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:rar \"db backup\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f8aa164b06",
+    "category": "backups",
+    "name": ".rar — \"export\"",
+    "template": "site:{DOMAIN} filetype:rar \"export\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b179ed07f0",
+    "category": "backups",
+    "name": ".rar — \"dump\"",
+    "template": "site:{DOMAIN} filetype:rar \"dump\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-ba32c3b60c",
+    "category": "backups",
+    "name": ".rar — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:rar \"snapshot\"",
+    "description": "Localizar arquivos .rar indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "rar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-5a08af6ed9",
+    "category": "backups",
+    "name": "Backup .7z indexado",
+    "template": "site:{DOMAIN} filetype:7z",
+    "description": "Localizar arquivos de backup .7z indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-ef5d88a9a7",
+    "category": "backups",
+    "name": ".7z — \"backup\"",
+    "template": "site:{DOMAIN} filetype:7z \"backup\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-d2f6fdc14a",
+    "category": "backups",
+    "name": ".7z — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:7z \"database dump\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-d20014b356",
+    "category": "backups",
+    "name": ".7z — \"old\"",
+    "template": "site:{DOMAIN} filetype:7z \"old\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-361720c8cc",
+    "category": "backups",
+    "name": ".7z — \"archive\"",
+    "template": "site:{DOMAIN} filetype:7z \"archive\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b9ec049b35",
+    "category": "backups",
+    "name": ".7z — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:7z \"full backup\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-a2a97a1c86",
+    "category": "backups",
+    "name": ".7z — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:7z \"site backup\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c8e5bcde1d",
+    "category": "backups",
+    "name": ".7z — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:7z \"db backup\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-549ff7aac2",
+    "category": "backups",
+    "name": ".7z — \"export\"",
+    "template": "site:{DOMAIN} filetype:7z \"export\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-bae7085aea",
+    "category": "backups",
+    "name": ".7z — \"dump\"",
+    "template": "site:{DOMAIN} filetype:7z \"dump\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-09f320c125",
+    "category": "backups",
+    "name": ".7z — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:7z \"snapshot\"",
+    "description": "Localizar arquivos .7z indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "7z",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-0711c4df30",
+    "category": "backups",
+    "name": "Backup .tar indexado",
+    "template": "site:{DOMAIN} filetype:tar",
+    "description": "Localizar arquivos de backup .tar indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-62116662e4",
+    "category": "backups",
+    "name": ".tar — \"backup\"",
+    "template": "site:{DOMAIN} filetype:tar \"backup\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-8e8299399b",
+    "category": "backups",
+    "name": ".tar — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:tar \"database dump\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-8800ba20cc",
+    "category": "backups",
+    "name": ".tar — \"old\"",
+    "template": "site:{DOMAIN} filetype:tar \"old\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-e3d8bdfaf8",
+    "category": "backups",
+    "name": ".tar — \"archive\"",
+    "template": "site:{DOMAIN} filetype:tar \"archive\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c8fff3b0b2",
+    "category": "backups",
+    "name": ".tar — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:tar \"full backup\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-a729f6bf20",
+    "category": "backups",
+    "name": ".tar — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:tar \"site backup\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-056dc28626",
+    "category": "backups",
+    "name": ".tar — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:tar \"db backup\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-75d51a821a",
+    "category": "backups",
+    "name": ".tar — \"export\"",
+    "template": "site:{DOMAIN} filetype:tar \"export\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c854db53e9",
+    "category": "backups",
+    "name": ".tar — \"dump\"",
+    "template": "site:{DOMAIN} filetype:tar \"dump\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-5625590550",
+    "category": "backups",
+    "name": ".tar — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:tar \"snapshot\"",
+    "description": "Localizar arquivos .tar indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-5312b6a7ce",
+    "category": "backups",
+    "name": "Backup .tar.gz indexado",
+    "template": "site:{DOMAIN} filetype:tar.gz",
+    "description": "Localizar arquivos de backup .tar.gz indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-64f395397f",
+    "category": "backups",
+    "name": ".tar.gz — \"backup\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"backup\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-e290f6ec79",
+    "category": "backups",
+    "name": ".tar.gz — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"database dump\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b63520f8f1",
+    "category": "backups",
+    "name": ".tar.gz — \"old\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"old\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-ac20e799f6",
+    "category": "backups",
+    "name": ".tar.gz — \"archive\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"archive\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-09dd20919a",
+    "category": "backups",
+    "name": ".tar.gz — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"full backup\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-7f6db87a53",
+    "category": "backups",
+    "name": ".tar.gz — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"site backup\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-51dca8ba71",
+    "category": "backups",
+    "name": ".tar.gz — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"db backup\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-9c319ec00c",
+    "category": "backups",
+    "name": ".tar.gz — \"export\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"export\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-591bd0017e",
+    "category": "backups",
+    "name": ".tar.gz — \"dump\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"dump\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-3964d97fd1",
+    "category": "backups",
+    "name": ".tar.gz — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:tar.gz \"snapshot\"",
+    "description": "Localizar arquivos .tar.gz indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tar.gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-bac8f96594",
+    "category": "backups",
+    "name": "Backup .bak indexado",
+    "template": "site:{DOMAIN} filetype:bak",
+    "description": "Localizar arquivos de backup .bak indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-e9baa982a6",
+    "category": "backups",
+    "name": ".bak — \"backup\"",
+    "template": "site:{DOMAIN} filetype:bak \"backup\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-aa16d0a07a",
+    "category": "backups",
+    "name": ".bak — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:bak \"database dump\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-4047309811",
+    "category": "backups",
+    "name": ".bak — \"old\"",
+    "template": "site:{DOMAIN} filetype:bak \"old\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c750a9384d",
+    "category": "backups",
+    "name": ".bak — \"archive\"",
+    "template": "site:{DOMAIN} filetype:bak \"archive\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-223f2fcc8c",
+    "category": "backups",
+    "name": ".bak — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:bak \"full backup\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-79cc79363a",
+    "category": "backups",
+    "name": ".bak — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:bak \"site backup\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-5f902c6d65",
+    "category": "backups",
+    "name": ".bak — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:bak \"db backup\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-d1c14f0cda",
+    "category": "backups",
+    "name": ".bak — \"export\"",
+    "template": "site:{DOMAIN} filetype:bak \"export\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-58989031bf",
+    "category": "backups",
+    "name": ".bak — \"dump\"",
+    "template": "site:{DOMAIN} filetype:bak \"dump\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f1e281139c",
+    "category": "backups",
+    "name": ".bak — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:bak \"snapshot\"",
+    "description": "Localizar arquivos .bak indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "bak",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-dc4d5356fa",
+    "category": "backups",
+    "name": "Backup .backup indexado",
+    "template": "site:{DOMAIN} filetype:backup",
+    "description": "Localizar arquivos de backup .backup indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-2d7a71e23e",
+    "category": "backups",
+    "name": ".backup — \"backup\"",
+    "template": "site:{DOMAIN} filetype:backup \"backup\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-63c4bd1093",
+    "category": "backups",
+    "name": ".backup — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:backup \"database dump\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f574c2e7cd",
+    "category": "backups",
+    "name": ".backup — \"old\"",
+    "template": "site:{DOMAIN} filetype:backup \"old\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-4f7b551414",
+    "category": "backups",
+    "name": ".backup — \"archive\"",
+    "template": "site:{DOMAIN} filetype:backup \"archive\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-dedaf4a08a",
+    "category": "backups",
+    "name": ".backup — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:backup \"full backup\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f9e75d6ab2",
+    "category": "backups",
+    "name": ".backup — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:backup \"site backup\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-1026a008f6",
+    "category": "backups",
+    "name": ".backup — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:backup \"db backup\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-170e0179be",
+    "category": "backups",
+    "name": ".backup — \"export\"",
+    "template": "site:{DOMAIN} filetype:backup \"export\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-4d259e1f7b",
+    "category": "backups",
+    "name": ".backup — \"dump\"",
+    "template": "site:{DOMAIN} filetype:backup \"dump\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-358a7bd60a",
+    "category": "backups",
+    "name": ".backup — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:backup \"snapshot\"",
+    "description": "Localizar arquivos .backup indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "backup",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-bd9b8c4992",
+    "category": "backups",
+    "name": "Backup .old indexado",
+    "template": "site:{DOMAIN} filetype:old",
+    "description": "Localizar arquivos de backup .old indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f27c941dc3",
+    "category": "backups",
+    "name": ".old — \"backup\"",
+    "template": "site:{DOMAIN} filetype:old \"backup\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-fbe684c82f",
+    "category": "backups",
+    "name": ".old — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:old \"database dump\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-d10a5de265",
+    "category": "backups",
+    "name": ".old — \"old\"",
+    "template": "site:{DOMAIN} filetype:old \"old\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c8e794dbfb",
+    "category": "backups",
+    "name": ".old — \"archive\"",
+    "template": "site:{DOMAIN} filetype:old \"archive\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-bd866b5f33",
+    "category": "backups",
+    "name": ".old — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:old \"full backup\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-123a0df1cd",
+    "category": "backups",
+    "name": ".old — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:old \"site backup\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-54df3d18b4",
+    "category": "backups",
+    "name": ".old — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:old \"db backup\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-547ac58fa0",
+    "category": "backups",
+    "name": ".old — \"export\"",
+    "template": "site:{DOMAIN} filetype:old \"export\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-0be07eba70",
+    "category": "backups",
+    "name": ".old — \"dump\"",
+    "template": "site:{DOMAIN} filetype:old \"dump\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c610e309c3",
+    "category": "backups",
+    "name": ".old — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:old \"snapshot\"",
+    "description": "Localizar arquivos .old indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "old",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b17e3d5a83",
+    "category": "backups",
+    "name": "Backup .swp indexado",
+    "template": "site:{DOMAIN} filetype:swp",
+    "description": "Localizar arquivos de backup .swp indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-9108bf5da3",
+    "category": "backups",
+    "name": ".swp — \"backup\"",
+    "template": "site:{DOMAIN} filetype:swp \"backup\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-6f6784fd23",
+    "category": "backups",
+    "name": ".swp — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:swp \"database dump\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f3c784c83a",
+    "category": "backups",
+    "name": ".swp — \"old\"",
+    "template": "site:{DOMAIN} filetype:swp \"old\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-34fb0b3e8f",
+    "category": "backups",
+    "name": ".swp — \"archive\"",
+    "template": "site:{DOMAIN} filetype:swp \"archive\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-dcdc0eca48",
+    "category": "backups",
+    "name": ".swp — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:swp \"full backup\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-30b2e19a6a",
+    "category": "backups",
+    "name": ".swp — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:swp \"site backup\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-cf46b88fcc",
+    "category": "backups",
+    "name": ".swp — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:swp \"db backup\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-a9783d8efc",
+    "category": "backups",
+    "name": ".swp — \"export\"",
+    "template": "site:{DOMAIN} filetype:swp \"export\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c407fdfc0e",
+    "category": "backups",
+    "name": ".swp — \"dump\"",
+    "template": "site:{DOMAIN} filetype:swp \"dump\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-a2e331ac01",
+    "category": "backups",
+    "name": ".swp — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:swp \"snapshot\"",
+    "description": "Localizar arquivos .swp indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "swp",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-3871024f14",
+    "category": "backups",
+    "name": "Backup .gz indexado",
+    "template": "site:{DOMAIN} filetype:gz",
+    "description": "Localizar arquivos de backup .gz indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-373f94618b",
+    "category": "backups",
+    "name": ".gz — \"backup\"",
+    "template": "site:{DOMAIN} filetype:gz \"backup\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b827911ae2",
+    "category": "backups",
+    "name": ".gz — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:gz \"database dump\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-570bfd30d3",
+    "category": "backups",
+    "name": ".gz — \"old\"",
+    "template": "site:{DOMAIN} filetype:gz \"old\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-3afa1f0012",
+    "category": "backups",
+    "name": ".gz — \"archive\"",
+    "template": "site:{DOMAIN} filetype:gz \"archive\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-5cd4b056e3",
+    "category": "backups",
+    "name": ".gz — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:gz \"full backup\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-592ad17518",
+    "category": "backups",
+    "name": ".gz — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:gz \"site backup\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-9698fb5d7e",
+    "category": "backups",
+    "name": ".gz — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:gz \"db backup\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-52a343f65d",
+    "category": "backups",
+    "name": ".gz — \"export\"",
+    "template": "site:{DOMAIN} filetype:gz \"export\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b06c87ffda",
+    "category": "backups",
+    "name": ".gz — \"dump\"",
+    "template": "site:{DOMAIN} filetype:gz \"dump\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-2083582f80",
+    "category": "backups",
+    "name": ".gz — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:gz \"snapshot\"",
+    "description": "Localizar arquivos .gz indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "gz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-645d78e10c",
+    "category": "backups",
+    "name": "Backup .tgz indexado",
+    "template": "site:{DOMAIN} filetype:tgz",
+    "description": "Localizar arquivos de backup .tgz indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-e3721cc982",
+    "category": "backups",
+    "name": ".tgz — \"backup\"",
+    "template": "site:{DOMAIN} filetype:tgz \"backup\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c13608c447",
+    "category": "backups",
+    "name": ".tgz — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:tgz \"database dump\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-bec9dc4e31",
+    "category": "backups",
+    "name": ".tgz — \"old\"",
+    "template": "site:{DOMAIN} filetype:tgz \"old\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-a1c7407dff",
+    "category": "backups",
+    "name": ".tgz — \"archive\"",
+    "template": "site:{DOMAIN} filetype:tgz \"archive\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-95d3cccb60",
+    "category": "backups",
+    "name": ".tgz — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:tgz \"full backup\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-56acd27176",
+    "category": "backups",
+    "name": ".tgz — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:tgz \"site backup\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-1b05c632c0",
+    "category": "backups",
+    "name": ".tgz — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:tgz \"db backup\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c507135170",
+    "category": "backups",
+    "name": ".tgz — \"export\"",
+    "template": "site:{DOMAIN} filetype:tgz \"export\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b71c4d3b0e",
+    "category": "backups",
+    "name": ".tgz — \"dump\"",
+    "template": "site:{DOMAIN} filetype:tgz \"dump\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-d9d02efdec",
+    "category": "backups",
+    "name": ".tgz — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:tgz \"snapshot\"",
+    "description": "Localizar arquivos .tgz indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "tgz",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-a4d1815a0f",
+    "category": "backups",
+    "name": "Backup .orig indexado",
+    "template": "site:{DOMAIN} filetype:orig",
+    "description": "Localizar arquivos de backup .orig indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-082f32dbaf",
+    "category": "backups",
+    "name": ".orig — \"backup\"",
+    "template": "site:{DOMAIN} filetype:orig \"backup\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c579ce8e44",
+    "category": "backups",
+    "name": ".orig — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:orig \"database dump\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f80bc1e90b",
+    "category": "backups",
+    "name": ".orig — \"old\"",
+    "template": "site:{DOMAIN} filetype:orig \"old\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-411694f0aa",
+    "category": "backups",
+    "name": ".orig — \"archive\"",
+    "template": "site:{DOMAIN} filetype:orig \"archive\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b1fa249d5b",
+    "category": "backups",
+    "name": ".orig — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:orig \"full backup\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-00cf248f86",
+    "category": "backups",
+    "name": ".orig — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:orig \"site backup\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-01f91bd0e5",
+    "category": "backups",
+    "name": ".orig — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:orig \"db backup\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-57ebb29612",
+    "category": "backups",
+    "name": ".orig — \"export\"",
+    "template": "site:{DOMAIN} filetype:orig \"export\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-964b722fcb",
+    "category": "backups",
+    "name": ".orig — \"dump\"",
+    "template": "site:{DOMAIN} filetype:orig \"dump\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-f651ddea10",
+    "category": "backups",
+    "name": ".orig — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:orig \"snapshot\"",
+    "description": "Localizar arquivos .orig indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "orig",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-98b841926f",
+    "category": "backups",
+    "name": "Backup .save indexado",
+    "template": "site:{DOMAIN} filetype:save",
+    "description": "Localizar arquivos de backup .save indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-d092053d57",
+    "category": "backups",
+    "name": ".save — \"backup\"",
+    "template": "site:{DOMAIN} filetype:save \"backup\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-561770bec6",
+    "category": "backups",
+    "name": ".save — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:save \"database dump\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-c3fde44294",
+    "category": "backups",
+    "name": ".save — \"old\"",
+    "template": "site:{DOMAIN} filetype:save \"old\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-0e235d98d2",
+    "category": "backups",
+    "name": ".save — \"archive\"",
+    "template": "site:{DOMAIN} filetype:save \"archive\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-52c8a1980a",
+    "category": "backups",
+    "name": ".save — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:save \"full backup\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-797a2fe994",
+    "category": "backups",
+    "name": ".save — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:save \"site backup\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-a8cd7cc4b3",
+    "category": "backups",
+    "name": ".save — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:save \"db backup\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-6d718beaca",
+    "category": "backups",
+    "name": ".save — \"export\"",
+    "template": "site:{DOMAIN} filetype:save \"export\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-684656c9c7",
+    "category": "backups",
+    "name": ".save — \"dump\"",
+    "template": "site:{DOMAIN} filetype:save \"dump\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-cb3046a52a",
+    "category": "backups",
+    "name": ".save — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:save \"snapshot\"",
+    "description": "Localizar arquivos .save indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "save",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b295f18263",
+    "category": "backups",
+    "name": "Backup .dist indexado",
+    "template": "site:{DOMAIN} filetype:dist",
+    "description": "Localizar arquivos de backup .dist indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b1c1ecd003",
+    "category": "backups",
+    "name": ".dist — \"backup\"",
+    "template": "site:{DOMAIN} filetype:dist \"backup\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-0909161dd6",
+    "category": "backups",
+    "name": ".dist — \"database dump\"",
+    "template": "site:{DOMAIN} filetype:dist \"database dump\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"database dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-aa93fe81d5",
+    "category": "backups",
+    "name": ".dist — \"old\"",
+    "template": "site:{DOMAIN} filetype:dist \"old\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"old\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-e5c47e57b5",
+    "category": "backups",
+    "name": ".dist — \"archive\"",
+    "template": "site:{DOMAIN} filetype:dist \"archive\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"archive\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-8cb411148b",
+    "category": "backups",
+    "name": ".dist — \"full backup\"",
+    "template": "site:{DOMAIN} filetype:dist \"full backup\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"full backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-b6b1c241c7",
+    "category": "backups",
+    "name": ".dist — \"site backup\"",
+    "template": "site:{DOMAIN} filetype:dist \"site backup\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"site backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-de7343f009",
+    "category": "backups",
+    "name": ".dist — \"db backup\"",
+    "template": "site:{DOMAIN} filetype:dist \"db backup\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"db backup\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-cd14646a2d",
+    "category": "backups",
+    "name": ".dist — \"export\"",
+    "template": "site:{DOMAIN} filetype:dist \"export\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"export\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-047eba3466",
+    "category": "backups",
+    "name": ".dist — \"dump\"",
+    "template": "site:{DOMAIN} filetype:dist \"dump\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "BACK-27c40996cd",
+    "category": "backups",
+    "name": ".dist — \"snapshot\"",
+    "template": "site:{DOMAIN} filetype:dist \"snapshot\"",
+    "description": "Localizar arquivos .dist indexados relacionados a \"snapshot\".",
+    "severity": "HIGH",
+    "tags": [
+      "backups",
+      "dist",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

@@ -1,0 +1,5 @@
+# Dependências extras só para rodar a suíte de testes — não são necessárias
+# para USAR o Investigador, só para desenvolvê-lo.
+-r requirements.txt
+pytest>=8.0
+pytest-asyncio>=0.23

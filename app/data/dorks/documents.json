@@ -1,0 +1,1787 @@
+[
+  {
+    "id": "DOCU-a2b4f443d4",
+    "category": "documents",
+    "name": "Documento .pdf — \"invoice\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"invoice\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-8e9026c105",
+    "category": "documents",
+    "name": "Documento .pdf — \"resume\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"resume\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"resume\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ac0f7921d3",
+    "category": "documents",
+    "name": "Documento .pdf — \"curriculum vitae\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"curriculum vitae\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"curriculum vitae\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-880a0b371d",
+    "category": "documents",
+    "name": "Documento .pdf — \"contract\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"contract\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-2d4e565911",
+    "category": "documents",
+    "name": "Documento .pdf — \"meeting minutes\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"meeting minutes\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"meeting minutes\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d4decd3ea6",
+    "category": "documents",
+    "name": "Documento .pdf — \"presentation\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"presentation\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"presentation\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-336548b8da",
+    "category": "documents",
+    "name": "Documento .pdf — \"budget\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"budget\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-2934884904",
+    "category": "documents",
+    "name": "Documento .pdf — \"salary\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"salary\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e876db783d",
+    "category": "documents",
+    "name": "Documento .pdf — \"employee list\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"employee list\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-dacf7b89e9",
+    "category": "documents",
+    "name": "Documento .pdf — \"internal use only\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"internal use only\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-45c4cc95dc",
+    "category": "documents",
+    "name": "Documento .pdf — \"confidential\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"confidential\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d865c99e56",
+    "category": "documents",
+    "name": "Documento .pdf — \"draft\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"draft\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-5e2a0f40fa",
+    "category": "documents",
+    "name": "Documento .pdf — \"proposal\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"proposal\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"proposal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-25e2719171",
+    "category": "documents",
+    "name": "Documento .pdf — \"financial statement\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"financial statement\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"financial statement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ab80ab77d6",
+    "category": "documents",
+    "name": "Documento .pdf — \"org chart\"",
+    "template": "site:{DOMAIN} filetype:pdf intext:\"org chart\"",
+    "description": "Localizar documentos .pdf indexados relacionados a \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pdf",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-c68acdc2c4",
+    "category": "documents",
+    "name": "Documento .doc — \"invoice\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"invoice\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-08d34b368f",
+    "category": "documents",
+    "name": "Documento .doc — \"resume\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"resume\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"resume\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-9056108eaa",
+    "category": "documents",
+    "name": "Documento .doc — \"curriculum vitae\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"curriculum vitae\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"curriculum vitae\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d980cb13f4",
+    "category": "documents",
+    "name": "Documento .doc — \"contract\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"contract\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-260ac0c6e6",
+    "category": "documents",
+    "name": "Documento .doc — \"meeting minutes\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"meeting minutes\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"meeting minutes\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-4b903f2904",
+    "category": "documents",
+    "name": "Documento .doc — \"presentation\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"presentation\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"presentation\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e6ebb53dcd",
+    "category": "documents",
+    "name": "Documento .doc — \"budget\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"budget\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-de361b916f",
+    "category": "documents",
+    "name": "Documento .doc — \"salary\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"salary\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-473bb282e2",
+    "category": "documents",
+    "name": "Documento .doc — \"employee list\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"employee list\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-aee37626b2",
+    "category": "documents",
+    "name": "Documento .doc — \"internal use only\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"internal use only\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-413902d952",
+    "category": "documents",
+    "name": "Documento .doc — \"confidential\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"confidential\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ee247d8ef3",
+    "category": "documents",
+    "name": "Documento .doc — \"draft\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"draft\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-9ccbd5f170",
+    "category": "documents",
+    "name": "Documento .doc — \"proposal\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"proposal\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"proposal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-9c26a3dc4c",
+    "category": "documents",
+    "name": "Documento .doc — \"financial statement\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"financial statement\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"financial statement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-462fb48025",
+    "category": "documents",
+    "name": "Documento .doc — \"org chart\"",
+    "template": "site:{DOMAIN} filetype:doc intext:\"org chart\"",
+    "description": "Localizar documentos .doc indexados relacionados a \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "doc",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-18c7c48a80",
+    "category": "documents",
+    "name": "Documento .docx — \"invoice\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"invoice\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-6d7d9ebaf1",
+    "category": "documents",
+    "name": "Documento .docx — \"resume\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"resume\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"resume\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-bee56521c3",
+    "category": "documents",
+    "name": "Documento .docx — \"curriculum vitae\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"curriculum vitae\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"curriculum vitae\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-982b8773ee",
+    "category": "documents",
+    "name": "Documento .docx — \"contract\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"contract\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-6b6aa5cca4",
+    "category": "documents",
+    "name": "Documento .docx — \"meeting minutes\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"meeting minutes\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"meeting minutes\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ae907449de",
+    "category": "documents",
+    "name": "Documento .docx — \"presentation\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"presentation\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"presentation\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-4f673eac93",
+    "category": "documents",
+    "name": "Documento .docx — \"budget\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"budget\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-747a10e966",
+    "category": "documents",
+    "name": "Documento .docx — \"salary\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"salary\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-fd61d35f18",
+    "category": "documents",
+    "name": "Documento .docx — \"employee list\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"employee list\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-9d015f1c4d",
+    "category": "documents",
+    "name": "Documento .docx — \"internal use only\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"internal use only\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-25fb196a9c",
+    "category": "documents",
+    "name": "Documento .docx — \"confidential\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"confidential\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-95235d6f03",
+    "category": "documents",
+    "name": "Documento .docx — \"draft\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"draft\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-04e8b361f4",
+    "category": "documents",
+    "name": "Documento .docx — \"proposal\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"proposal\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"proposal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d342cef44e",
+    "category": "documents",
+    "name": "Documento .docx — \"financial statement\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"financial statement\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"financial statement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-bfe736cb82",
+    "category": "documents",
+    "name": "Documento .docx — \"org chart\"",
+    "template": "site:{DOMAIN} filetype:docx intext:\"org chart\"",
+    "description": "Localizar documentos .docx indexados relacionados a \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "docx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-dca2e0e0b7",
+    "category": "documents",
+    "name": "Documento .ppt — \"invoice\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"invoice\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-3f05be7425",
+    "category": "documents",
+    "name": "Documento .ppt — \"resume\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"resume\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"resume\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e737039a06",
+    "category": "documents",
+    "name": "Documento .ppt — \"curriculum vitae\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"curriculum vitae\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"curriculum vitae\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-2bc0d0ede1",
+    "category": "documents",
+    "name": "Documento .ppt — \"contract\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"contract\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ce72b5308a",
+    "category": "documents",
+    "name": "Documento .ppt — \"meeting minutes\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"meeting minutes\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"meeting minutes\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-53046c43e8",
+    "category": "documents",
+    "name": "Documento .ppt — \"presentation\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"presentation\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"presentation\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-dd10c46932",
+    "category": "documents",
+    "name": "Documento .ppt — \"budget\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"budget\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-8891b061b6",
+    "category": "documents",
+    "name": "Documento .ppt — \"salary\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"salary\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-b277fe6ae3",
+    "category": "documents",
+    "name": "Documento .ppt — \"employee list\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"employee list\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-1850d5d179",
+    "category": "documents",
+    "name": "Documento .ppt — \"internal use only\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"internal use only\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-81444a7f61",
+    "category": "documents",
+    "name": "Documento .ppt — \"confidential\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"confidential\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-19b5a3f9f8",
+    "category": "documents",
+    "name": "Documento .ppt — \"draft\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"draft\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-0c6d7ac994",
+    "category": "documents",
+    "name": "Documento .ppt — \"proposal\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"proposal\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"proposal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-f72f41103d",
+    "category": "documents",
+    "name": "Documento .ppt — \"financial statement\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"financial statement\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"financial statement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-586fbf6e9d",
+    "category": "documents",
+    "name": "Documento .ppt — \"org chart\"",
+    "template": "site:{DOMAIN} filetype:ppt intext:\"org chart\"",
+    "description": "Localizar documentos .ppt indexados relacionados a \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "ppt",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e1ea5540c1",
+    "category": "documents",
+    "name": "Documento .pptx — \"invoice\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"invoice\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d45d1589cc",
+    "category": "documents",
+    "name": "Documento .pptx — \"resume\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"resume\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"resume\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-68a339d396",
+    "category": "documents",
+    "name": "Documento .pptx — \"curriculum vitae\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"curriculum vitae\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"curriculum vitae\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-93be782722",
+    "category": "documents",
+    "name": "Documento .pptx — \"contract\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"contract\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ffd0ca53a8",
+    "category": "documents",
+    "name": "Documento .pptx — \"meeting minutes\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"meeting minutes\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"meeting minutes\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-4ed2a5f496",
+    "category": "documents",
+    "name": "Documento .pptx — \"presentation\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"presentation\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"presentation\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-283f20ae6c",
+    "category": "documents",
+    "name": "Documento .pptx — \"budget\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"budget\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e02cecc3fa",
+    "category": "documents",
+    "name": "Documento .pptx — \"salary\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"salary\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-bf9ceae8d7",
+    "category": "documents",
+    "name": "Documento .pptx — \"employee list\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"employee list\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-3fb021d034",
+    "category": "documents",
+    "name": "Documento .pptx — \"internal use only\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"internal use only\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e2b6a13e9d",
+    "category": "documents",
+    "name": "Documento .pptx — \"confidential\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"confidential\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-8c1afb2aa3",
+    "category": "documents",
+    "name": "Documento .pptx — \"draft\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"draft\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-b768f6d7a7",
+    "category": "documents",
+    "name": "Documento .pptx — \"proposal\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"proposal\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"proposal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-b6a6218949",
+    "category": "documents",
+    "name": "Documento .pptx — \"financial statement\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"financial statement\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"financial statement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-f6f1c68220",
+    "category": "documents",
+    "name": "Documento .pptx — \"org chart\"",
+    "template": "site:{DOMAIN} filetype:pptx intext:\"org chart\"",
+    "description": "Localizar documentos .pptx indexados relacionados a \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "pptx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-f08223bd4d",
+    "category": "documents",
+    "name": "Documento .xls — \"invoice\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"invoice\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-a270c802f7",
+    "category": "documents",
+    "name": "Documento .xls — \"resume\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"resume\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"resume\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e53b8af922",
+    "category": "documents",
+    "name": "Documento .xls — \"curriculum vitae\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"curriculum vitae\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"curriculum vitae\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-8342f5ce09",
+    "category": "documents",
+    "name": "Documento .xls — \"contract\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"contract\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-676d80d7bb",
+    "category": "documents",
+    "name": "Documento .xls — \"meeting minutes\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"meeting minutes\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"meeting minutes\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-5d6026a9fb",
+    "category": "documents",
+    "name": "Documento .xls — \"presentation\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"presentation\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"presentation\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-0d6011f3f5",
+    "category": "documents",
+    "name": "Documento .xls — \"budget\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"budget\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d2beef831d",
+    "category": "documents",
+    "name": "Documento .xls — \"salary\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"salary\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-2bb469a2ad",
+    "category": "documents",
+    "name": "Documento .xls — \"employee list\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"employee list\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e0363f42cb",
+    "category": "documents",
+    "name": "Documento .xls — \"internal use only\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"internal use only\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-72c4453193",
+    "category": "documents",
+    "name": "Documento .xls — \"confidential\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"confidential\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-655201ed3b",
+    "category": "documents",
+    "name": "Documento .xls — \"draft\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"draft\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-307137decb",
+    "category": "documents",
+    "name": "Documento .xls — \"proposal\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"proposal\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"proposal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ffbac0ca96",
+    "category": "documents",
+    "name": "Documento .xls — \"financial statement\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"financial statement\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"financial statement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-b58465c6a2",
+    "category": "documents",
+    "name": "Documento .xls — \"org chart\"",
+    "template": "site:{DOMAIN} filetype:xls intext:\"org chart\"",
+    "description": "Localizar documentos .xls indexados relacionados a \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xls",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d5929621a5",
+    "category": "documents",
+    "name": "Documento .xlsx — \"invoice\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"invoice\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-e60fb33f83",
+    "category": "documents",
+    "name": "Documento .xlsx — \"resume\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"resume\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"resume\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d78c3d4ccd",
+    "category": "documents",
+    "name": "Documento .xlsx — \"curriculum vitae\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"curriculum vitae\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"curriculum vitae\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-ba588c1cc7",
+    "category": "documents",
+    "name": "Documento .xlsx — \"contract\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"contract\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-4f82d94a54",
+    "category": "documents",
+    "name": "Documento .xlsx — \"meeting minutes\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"meeting minutes\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"meeting minutes\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-d551220f96",
+    "category": "documents",
+    "name": "Documento .xlsx — \"presentation\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"presentation\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"presentation\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-9040247a35",
+    "category": "documents",
+    "name": "Documento .xlsx — \"budget\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"budget\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-0a1736148b",
+    "category": "documents",
+    "name": "Documento .xlsx — \"salary\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"salary\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-6416e4bb3d",
+    "category": "documents",
+    "name": "Documento .xlsx — \"employee list\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"employee list\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-01744767da",
+    "category": "documents",
+    "name": "Documento .xlsx — \"internal use only\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"internal use only\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-27009f86e5",
+    "category": "documents",
+    "name": "Documento .xlsx — \"confidential\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"confidential\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-b4d86f7f55",
+    "category": "documents",
+    "name": "Documento .xlsx — \"draft\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"draft\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-49d14ddbd1",
+    "category": "documents",
+    "name": "Documento .xlsx — \"proposal\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"proposal\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"proposal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-5806181e96",
+    "category": "documents",
+    "name": "Documento .xlsx — \"financial statement\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"financial statement\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"financial statement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "DOCU-fb4ebc1b22",
+    "category": "documents",
+    "name": "Documento .xlsx — \"org chart\"",
+    "template": "site:{DOMAIN} filetype:xlsx intext:\"org chart\"",
+    "description": "Localizar documentos .xlsx indexados relacionados a \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "documents",
+      "xlsx",
+      "content"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

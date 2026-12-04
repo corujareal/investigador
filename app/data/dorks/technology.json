@@ -1,0 +1,610 @@
+[
+  {
+    "id": "TECH-ffae63233c",
+    "category": "technology",
+    "name": "Endpoint técnico: wp-login.php",
+    "template": "site:{DOMAIN} inurl:wp-login.php",
+    "description": "Painel de login do WordPress — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-19d3ef054e",
+    "category": "technology",
+    "name": "Endpoint técnico: wp-admin",
+    "template": "site:{DOMAIN} inurl:wp-admin",
+    "description": "Área administrativa do WordPress — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-d50712a41a",
+    "category": "technology",
+    "name": "Endpoint técnico: wp-json",
+    "template": "site:{DOMAIN} inurl:wp-json",
+    "description": "REST API do WordPress — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-970f4bb74a",
+    "category": "technology",
+    "name": "Endpoint técnico: xmlrpc.php",
+    "template": "site:{DOMAIN} inurl:xmlrpc.php",
+    "description": "Endpoint XML-RPC do WordPress — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-ee7a20f264",
+    "category": "technology",
+    "name": "Endpoint técnico: phpmyadmin",
+    "template": "site:{DOMAIN} inurl:phpmyadmin",
+    "description": "Painel phpMyAdmin — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-5d9b82ff2f",
+    "category": "technology",
+    "name": "Endpoint técnico: adminer.php",
+    "template": "site:{DOMAIN} inurl:adminer.php",
+    "description": "Ferramenta Adminer de administração de banco — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-9434590cde",
+    "category": "technology",
+    "name": "Endpoint técnico: server-status",
+    "template": "site:{DOMAIN} inurl:server-status",
+    "description": "Página de status do Apache (mod_status) — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-1584416877",
+    "category": "technology",
+    "name": "Endpoint técnico: actuator",
+    "template": "site:{DOMAIN} inurl:actuator",
+    "description": "Endpoint Spring Boot Actuator — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-7eeb3e5ccf",
+    "category": "technology",
+    "name": "Endpoint técnico: swagger-ui",
+    "template": "site:{DOMAIN} inurl:swagger-ui",
+    "description": "Documentação de API via Swagger UI — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-0c82647f83",
+    "category": "technology",
+    "name": "Endpoint técnico: graphql",
+    "template": "site:{DOMAIN} inurl:graphql",
+    "description": "Endpoint GraphQL — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-897f03404f",
+    "category": "technology",
+    "name": "Endpoint técnico: debug/vars",
+    "template": "site:{DOMAIN} inurl:debug/vars",
+    "description": "Endpoint de debug (expvar/Go) — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-8708bebc2b",
+    "category": "technology",
+    "name": "Endpoint técnico: metrics",
+    "template": "site:{DOMAIN} inurl:metrics",
+    "description": "Endpoint de métricas (ex.: Prometheus) — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-4b921b4bab",
+    "category": "technology",
+    "name": "Endpoint técnico: .git/HEAD",
+    "template": "site:{DOMAIN} inurl:.git/HEAD",
+    "description": "Repositório Git exposto — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "MEDIUM",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-719795cbe1",
+    "category": "technology",
+    "name": "Endpoint técnico: .env",
+    "template": "site:{DOMAIN} inurl:.env",
+    "description": "Arquivo de variáveis de ambiente exposto — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "MEDIUM",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-44666f6957",
+    "category": "technology",
+    "name": "Endpoint técnico: config.json",
+    "template": "site:{DOMAIN} inurl:config.json",
+    "description": "Arquivo de configuração exposto — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-4bd843fb44",
+    "category": "technology",
+    "name": "Endpoint técnico: manifest.json",
+    "template": "site:{DOMAIN} inurl:manifest.json",
+    "description": "Manifesto de aplicação web exposto — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-a3e0046e1f",
+    "category": "technology",
+    "name": "Endpoint técnico: .htpasswd",
+    "template": "site:{DOMAIN} inurl:.htpasswd",
+    "description": "Arquivo de autenticação básica exposto — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "MEDIUM",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-4f400b791c",
+    "category": "technology",
+    "name": "Endpoint técnico: id_rsa",
+    "template": "site:{DOMAIN} inurl:id_rsa",
+    "description": "Chave privada SSH potencialmente exposta — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "MEDIUM",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-292700cb1d",
+    "category": "technology",
+    "name": "Endpoint técnico: credentials.json",
+    "template": "site:{DOMAIN} inurl:credentials.json",
+    "description": "Arquivo de credenciais exposto — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "MEDIUM",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-8232c9f17b",
+    "category": "technology",
+    "name": "Endpoint técnico: docker-compose.yml",
+    "template": "site:{DOMAIN} inurl:docker-compose.yml",
+    "description": "Arquivo docker-compose exposto — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-4200b79de3",
+    "category": "technology",
+    "name": "Endpoint técnico: grafana/login",
+    "template": "site:{DOMAIN} inurl:grafana/login",
+    "description": "Painel Grafana — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-fbef427c1d",
+    "category": "technology",
+    "name": "Endpoint técnico: kibana",
+    "template": "site:{DOMAIN} inurl:kibana",
+    "description": "Painel Kibana — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-14ae334742",
+    "category": "technology",
+    "name": "Endpoint técnico: _cat/indices",
+    "template": "site:{DOMAIN} inurl:_cat/indices",
+    "description": "API administrativa do Elasticsearch exposta — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-f9698ef149",
+    "category": "technology",
+    "name": "Endpoint técnico: jenkins/login",
+    "template": "site:{DOMAIN} inurl:jenkins/login",
+    "description": "Painel Jenkins — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-1fc60450ef",
+    "category": "technology",
+    "name": "Endpoint técnico: zabbix",
+    "template": "site:{DOMAIN} inurl:zabbix",
+    "description": "Painel Zabbix — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-f6dff8c9bd",
+    "category": "technology",
+    "name": "Endpoint técnico: nagios",
+    "template": "site:{DOMAIN} inurl:nagios",
+    "description": "Painel Nagios — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-162088eb89",
+    "category": "technology",
+    "name": "Endpoint técnico: rabbitmq",
+    "template": "site:{DOMAIN} inurl:rabbitmq",
+    "description": "Painel de gerência do RabbitMQ — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-41ec983422",
+    "category": "technology",
+    "name": "Endpoint técnico: portainer",
+    "template": "site:{DOMAIN} inurl:portainer",
+    "description": "Painel Portainer (gestão de containers) — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-484084d5f1",
+    "category": "technology",
+    "name": "Endpoint técnico: consul/ui",
+    "template": "site:{DOMAIN} inurl:consul/ui",
+    "description": "UI do HashiCorp Consul — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-06b1c6a8e6",
+    "category": "technology",
+    "name": "Endpoint técnico: vault/ui",
+    "template": "site:{DOMAIN} inurl:vault/ui",
+    "description": "UI do HashiCorp Vault — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-b71a766e44",
+    "category": "technology",
+    "name": "Endpoint técnico: airflow/login",
+    "template": "site:{DOMAIN} inurl:airflow/login",
+    "description": "Painel Apache Airflow — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-75fc85424e",
+    "category": "technology",
+    "name": "Endpoint técnico: superset/login",
+    "template": "site:{DOMAIN} inurl:superset/login",
+    "description": "Painel Apache Superset — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-c8d25f6236",
+    "category": "technology",
+    "name": "Endpoint técnico: metabase",
+    "template": "site:{DOMAIN} inurl:metabase",
+    "description": "Painel Metabase — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-937a3208a3",
+    "category": "technology",
+    "name": "Endpoint técnico: nextcloud/login",
+    "template": "site:{DOMAIN} inurl:nextcloud/login",
+    "description": "Painel Nextcloud — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-bf50bd60c9",
+    "category": "technology",
+    "name": "Endpoint técnico: rocket.chat/admin",
+    "template": "site:{DOMAIN} inurl:rocket.chat/admin",
+    "description": "Painel administrativo do Rocket.Chat — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-cdc537247f",
+    "category": "technology",
+    "name": "Endpoint técnico: traefik",
+    "template": "site:{DOMAIN} inurl:traefik",
+    "description": "Dashboard do Traefik — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-04715c4685",
+    "category": "technology",
+    "name": "Endpoint técnico: pgadmin4",
+    "template": "site:{DOMAIN} inurl:pgadmin4",
+    "description": "Painel pgAdmin — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "TECH-def6a42ec9",
+    "category": "technology",
+    "name": "Endpoint técnico: minio/login",
+    "template": "site:{DOMAIN} inurl:minio/login",
+    "description": "Console MinIO (S3-compatible) — indício de tecnologia em uso, indexado publicamente.",
+    "severity": "INFO",
+    "tags": [
+      "technology",
+      "fingerprint"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

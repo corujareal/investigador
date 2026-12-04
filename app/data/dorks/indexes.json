@@ -1,0 +1,482 @@
+[
+  {
+    "id": "INDE-ccaa7a6f43",
+    "category": "indexes",
+    "name": "Listagem indexando .pdf",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"pdf\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .pdf.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "pdf"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-ac29e06ce8",
+    "category": "indexes",
+    "name": "Cache/índice de .pdf",
+    "template": "site:{DOMAIN} filetype:pdf inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .pdf.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "pdf"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-360c5049fc",
+    "category": "indexes",
+    "name": "Parent directory + .pdf",
+    "template": "site:{DOMAIN} \"parent directory\" \"pdf\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .pdf.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "pdf"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-f8321f4d74",
+    "category": "indexes",
+    "name": "Listagem indexando .zip",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"zip\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .zip.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "zip"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-ce7c56c723",
+    "category": "indexes",
+    "name": "Cache/índice de .zip",
+    "template": "site:{DOMAIN} filetype:zip inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .zip.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "zip"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-d65aae03c3",
+    "category": "indexes",
+    "name": "Parent directory + .zip",
+    "template": "site:{DOMAIN} \"parent directory\" \"zip\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .zip.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "zip"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-8b67586b01",
+    "category": "indexes",
+    "name": "Listagem indexando .mp4",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"mp4\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .mp4.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "mp4"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-eb23bbcaf9",
+    "category": "indexes",
+    "name": "Cache/índice de .mp4",
+    "template": "site:{DOMAIN} filetype:mp4 inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .mp4.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "mp4"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-6d975112ed",
+    "category": "indexes",
+    "name": "Parent directory + .mp4",
+    "template": "site:{DOMAIN} \"parent directory\" \"mp4\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .mp4.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "mp4"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-fa5838176a",
+    "category": "indexes",
+    "name": "Listagem indexando .mp3",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"mp3\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .mp3.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "mp3"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-d62b2a4db4",
+    "category": "indexes",
+    "name": "Cache/índice de .mp3",
+    "template": "site:{DOMAIN} filetype:mp3 inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .mp3.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "mp3"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-2ac0a3421e",
+    "category": "indexes",
+    "name": "Parent directory + .mp3",
+    "template": "site:{DOMAIN} \"parent directory\" \"mp3\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .mp3.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "mp3"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-c6410d3afb",
+    "category": "indexes",
+    "name": "Listagem indexando .csv",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"csv\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .csv.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "csv"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-67452e921c",
+    "category": "indexes",
+    "name": "Cache/índice de .csv",
+    "template": "site:{DOMAIN} filetype:csv inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .csv.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "csv"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-79ff5d9cf8",
+    "category": "indexes",
+    "name": "Parent directory + .csv",
+    "template": "site:{DOMAIN} \"parent directory\" \"csv\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .csv.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "csv"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-b80cdf08da",
+    "category": "indexes",
+    "name": "Listagem indexando .xls",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"xls\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .xls.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "xls"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-4a5579b90c",
+    "category": "indexes",
+    "name": "Cache/índice de .xls",
+    "template": "site:{DOMAIN} filetype:xls inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .xls.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "xls"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-5408fa7336",
+    "category": "indexes",
+    "name": "Parent directory + .xls",
+    "template": "site:{DOMAIN} \"parent directory\" \"xls\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .xls.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "xls"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-8bce58013e",
+    "category": "indexes",
+    "name": "Listagem indexando .sql",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"sql\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .sql.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "sql"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-6e28ae7c0a",
+    "category": "indexes",
+    "name": "Cache/índice de .sql",
+    "template": "site:{DOMAIN} filetype:sql inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .sql.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "sql"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-fd776a154e",
+    "category": "indexes",
+    "name": "Parent directory + .sql",
+    "template": "site:{DOMAIN} \"parent directory\" \"sql\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .sql.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "sql"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-2a108d974e",
+    "category": "indexes",
+    "name": "Listagem indexando .bak",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"bak\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .bak.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "bak"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-20cb5279ec",
+    "category": "indexes",
+    "name": "Cache/índice de .bak",
+    "template": "site:{DOMAIN} filetype:bak inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .bak.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "bak"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-3399315961",
+    "category": "indexes",
+    "name": "Parent directory + .bak",
+    "template": "site:{DOMAIN} \"parent directory\" \"bak\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .bak.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "bak"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-fb2d1b41a3",
+    "category": "indexes",
+    "name": "Listagem indexando .doc",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"doc\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .doc.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "doc"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-a591809843",
+    "category": "indexes",
+    "name": "Cache/índice de .doc",
+    "template": "site:{DOMAIN} filetype:doc inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .doc.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "doc"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-02b28cb653",
+    "category": "indexes",
+    "name": "Parent directory + .doc",
+    "template": "site:{DOMAIN} \"parent directory\" \"doc\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .doc.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "doc"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-5484f54a22",
+    "category": "indexes",
+    "name": "Listagem indexando .rar",
+    "template": "site:{DOMAIN} intitle:\"index of\" \"rar\"",
+    "description": "Localizar listagens de diretório que indexam arquivos .rar.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "rar"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-584cfbeb83",
+    "category": "indexes",
+    "name": "Cache/índice de .rar",
+    "template": "site:{DOMAIN} filetype:rar inurl:index",
+    "description": "Localizar páginas de índice relacionadas a arquivos .rar.",
+    "severity": "LOW",
+    "tags": [
+      "indexes",
+      "rar"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "INDE-965248b12e",
+    "category": "indexes",
+    "name": "Parent directory + .rar",
+    "template": "site:{DOMAIN} \"parent directory\" \"rar\"",
+    "description": "Localizar listagens estilo Apache 'Parent Directory' contendo .rar.",
+    "severity": "MEDIUM",
+    "tags": [
+      "indexes",
+      "rar"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

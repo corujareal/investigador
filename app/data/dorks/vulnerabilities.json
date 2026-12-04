@@ -1,0 +1,242 @@
+[
+  {
+    "id": "VULN-af6e6d3b6f",
+    "category": "vulnerabilities",
+    "name": "Referência em Exploit-DB",
+    "template": "site:exploit-db.com \"{DOMAIN}\"",
+    "description": "Referência em Exploit-DB relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-8d1e7f773b",
+    "category": "vulnerabilities",
+    "name": "Menção em relatório público do HackerOne",
+    "template": "site:hackerone.com \"{DOMAIN}\"",
+    "description": "Menção em relatório público do HackerOne relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-4050495b56",
+    "category": "vulnerabilities",
+    "name": "Menção em relatório público do Bugcrowd",
+    "template": "site:bugcrowd.com \"{DOMAIN}\"",
+    "description": "Menção em relatório público do Bugcrowd relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-5a38435f2e",
+    "category": "vulnerabilities",
+    "name": "Registro no National Vulnerability Database",
+    "template": "site:nvd.nist.gov \"{DOMAIN}\"",
+    "description": "Registro no National Vulnerability Database relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-54172e8fbb",
+    "category": "vulnerabilities",
+    "name": "Registro CVE associado",
+    "template": "site:cve.mitre.org \"{DOMAIN}\"",
+    "description": "Registro CVE associado relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-2c1ae3afe9",
+    "category": "vulnerabilities",
+    "name": "Relatório de vulnerabilidade em open source",
+    "template": "site:huntr.dev \"{DOMAIN}\"",
+    "description": "Relatório de vulnerabilidade em open source relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-9f98c99484",
+    "category": "vulnerabilities",
+    "name": "Discussão em mailing list de segurança",
+    "template": "site:seclists.org \"{DOMAIN}\"",
+    "description": "Discussão em mailing list de segurança relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-2562b2eed6",
+    "category": "vulnerabilities",
+    "name": "Referência no Packet Storm",
+    "template": "site:packetstormsecurity.com \"{DOMAIN}\"",
+    "description": "Referência no Packet Storm relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-51c8c4026a",
+    "category": "vulnerabilities",
+    "name": "Página de disclosure responsável",
+    "template": "intext:\"responsible disclosure\" \"{DOMAIN}\"",
+    "description": "Página de disclosure responsável relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "REFERENCE"
+  },
+  {
+    "id": "VULN-2707fb4d03",
+    "category": "vulnerabilities",
+    "name": "Advisory de segurança público",
+    "template": "intext:\"security advisory\" \"{DOMAIN}\"",
+    "description": "Advisory de segurança público relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "MEDIUM",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "POSSIBLE_VULNERABILITY"
+  },
+  {
+    "id": "VULN-262551f2a3",
+    "category": "vulnerabilities",
+    "name": "Relatório de vulnerabilidade público",
+    "template": "intext:\"vulnerability report\" \"{DOMAIN}\"",
+    "description": "Relatório de vulnerabilidade público relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "MEDIUM",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "POSSIBLE_VULNERABILITY"
+  },
+  {
+    "id": "VULN-ee7a6564c0",
+    "category": "vulnerabilities",
+    "name": "Menção direta a identificador CVE",
+    "template": "intext:\"CVE-\" \"{DOMAIN}\"",
+    "description": "Menção direta a identificador CVE relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "MEDIUM",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "POSSIBLE_VULNERABILITY"
+  },
+  {
+    "id": "VULN-29f918fe9c",
+    "category": "vulnerabilities",
+    "name": "Arquivo security.txt (RFC 9116)",
+    "template": "inurl:security.txt \"{DOMAIN}\"",
+    "description": "Arquivo security.txt (RFC 9116) relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "VULN-df4d7ab615",
+    "category": "vulnerabilities",
+    "name": "Possível PoC público referenciando o alvo",
+    "template": "intext:\"proof of concept\" \"{DOMAIN}\"",
+    "description": "Possível PoC público referenciando o alvo relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "INFO",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "INCONCLUSIVE"
+  },
+  {
+    "id": "VULN-977ded4bf0",
+    "category": "vulnerabilities",
+    "name": "Menção a falha não corrigida",
+    "template": "intext:\"unpatched\" \"{DOMAIN}\"",
+    "description": "Menção a falha não corrigida relacionado ao domínio-alvo. Apenas referência pública — não implica exploração.",
+    "severity": "MEDIUM",
+    "tags": [
+      "vulnerabilities",
+      "reference"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "POSSIBLE_VULNERABILITY"
+  }
+]

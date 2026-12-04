@@ -1,0 +1,5182 @@
+[
+  {
+    "id": "REPO-ea5ff05fbd",
+    "category": "repositories",
+    "name": "Menções ao domínio em github.com",
+    "template": "site:github.com \"{DOMAIN}\"",
+    "description": "Localizar repositórios ou páginas em github.com que mencionem o domínio-alvo.",
+    "severity": "LOW",
+    "tags": [
+      "repositories",
+      "github.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-157052ecf1",
+    "category": "repositories",
+    "name": "github.com — \"confidential\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"confidential\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-34744cbbab",
+    "category": "repositories",
+    "name": "github.com — \"internal use only\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"internal use only\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5d8b08c6e3",
+    "category": "repositories",
+    "name": "github.com — \"do not distribute\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"do not distribute\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"do not distribute\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ea305c41e2",
+    "category": "repositories",
+    "name": "github.com — \"not for distribution\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"not for distribution\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"not for distribution\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e08bb1067b",
+    "category": "repositories",
+    "name": "github.com — \"private\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"private\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"private\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6b2c6b83fe",
+    "category": "repositories",
+    "name": "github.com — \"restricted\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"restricted\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"restricted\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1f8a544aac",
+    "category": "repositories",
+    "name": "github.com — \"proprietary\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"proprietary\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"proprietary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-7bf40bb795",
+    "category": "repositories",
+    "name": "github.com — \"draft\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"draft\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5e20023488",
+    "category": "repositories",
+    "name": "github.com — \"internal\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"internal\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"internal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5f95e1e4ec",
+    "category": "repositories",
+    "name": "github.com — \"confidencial\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"confidencial\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"confidencial\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-26b9cd6d5e",
+    "category": "repositories",
+    "name": "github.com — \"uso interno\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"uso interno\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"uso interno\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ba872a19a9",
+    "category": "repositories",
+    "name": "github.com — \"não distribuir\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"não distribuir\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"não distribuir\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c77d0576f1",
+    "category": "repositories",
+    "name": "github.com — \"backup\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"backup\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"backup\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9efb0a5cdd",
+    "category": "repositories",
+    "name": "github.com — \"database dump\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"database dump\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"database dump\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9d2029db17",
+    "category": "repositories",
+    "name": "github.com — \"employee list\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"employee list\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4e2027869b",
+    "category": "repositories",
+    "name": "github.com — \"salary\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"salary\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-75086443f2",
+    "category": "repositories",
+    "name": "github.com — \"payroll\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"payroll\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"payroll\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f464944e3b",
+    "category": "repositories",
+    "name": "github.com — \"budget\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"budget\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-db3f8ccf74",
+    "category": "repositories",
+    "name": "github.com — \"contract\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"contract\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-77a5805557",
+    "category": "repositories",
+    "name": "github.com — \"invoice\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"invoice\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d02b1dbc4e",
+    "category": "repositories",
+    "name": "github.com — \"financial report\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"financial report\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"financial report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5339f1f1ba",
+    "category": "repositories",
+    "name": "github.com — \"credentials\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-078d7c296b",
+    "category": "repositories",
+    "name": "github.com — \"password list\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"password list\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"password list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-75bd71ab27",
+    "category": "repositories",
+    "name": "github.com — \"api key\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"api key\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"api key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0a59eaa078",
+    "category": "repositories",
+    "name": "github.com — \"secret key\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"secret key\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"secret key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a58ec2c440",
+    "category": "repositories",
+    "name": "github.com — \"access token\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"access token\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"access token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-28cc98b8bd",
+    "category": "repositories",
+    "name": "github.com — \"admin panel\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"admin panel\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"admin panel\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-14709913bc",
+    "category": "repositories",
+    "name": "github.com — \"test environment\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"test environment\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"test environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c205a47469",
+    "category": "repositories",
+    "name": "github.com — \"staging environment\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"staging environment\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"staging environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a8e2d4acaa",
+    "category": "repositories",
+    "name": "github.com — \"legacy system\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"legacy system\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"legacy system\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-920ab3c58c",
+    "category": "repositories",
+    "name": "github.com — \"not for public release\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"not for public release\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"not for public release\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9953531f00",
+    "category": "repositories",
+    "name": "github.com — \"internal memo\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"internal memo\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"internal memo\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-82b0646612",
+    "category": "repositories",
+    "name": "github.com — \"internal only\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"internal only\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"internal only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5b4a59acda",
+    "category": "repositories",
+    "name": "github.com — \"strictly confidential\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"strictly confidential\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"strictly confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5cac704829",
+    "category": "repositories",
+    "name": "github.com — \"personal data\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"personal data\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"personal data\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-64312f4227",
+    "category": "repositories",
+    "name": "github.com — \"sensitive information\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"sensitive information\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"sensitive information\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2a402f8fe9",
+    "category": "repositories",
+    "name": "github.com — \"customer list\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"customer list\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"customer list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-7a66425fc2",
+    "category": "repositories",
+    "name": "github.com — \"vendor agreement\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"vendor agreement\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"vendor agreement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-406900abdc",
+    "category": "repositories",
+    "name": "github.com — \"nda\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"nda\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"nda\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ec56144ffe",
+    "category": "repositories",
+    "name": "github.com — \"non-disclosure\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"non-disclosure\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"non-disclosure\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-8b04a1d79b",
+    "category": "repositories",
+    "name": "github.com — \"org chart\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"org chart\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2bb08fdd97",
+    "category": "repositories",
+    "name": "github.com — \"board meeting\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"board meeting\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"board meeting\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1a176e2d23",
+    "category": "repositories",
+    "name": "github.com — \"audit report\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"audit report\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"audit report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-59238cd2ab",
+    "category": "repositories",
+    "name": "github.com — \"penetration test report\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"penetration test report\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"penetration test report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-17b868bab7",
+    "category": "repositories",
+    "name": "github.com — \"security assessment\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"security assessment\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"security assessment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-cf2cf7de5a",
+    "category": "repositories",
+    "name": "github.com — \"incident report\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"incident report\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"incident report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5d0fdd4da3",
+    "category": "repositories",
+    "name": "github.com — \"network diagram\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"network diagram\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"network diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-8e2947407a",
+    "category": "repositories",
+    "name": "github.com — \"architecture diagram\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"architecture diagram\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"architecture diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-16ca5c8239",
+    "category": "repositories",
+    "name": "github.com — \"source code\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"source code\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"source code\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6bcbf24138",
+    "category": "repositories",
+    "name": "github.com — \"master password\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"master password\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"master password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-60e7e6d736",
+    "category": "repositories",
+    "name": "github.com — \"root password\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"root password\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"root password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9a2d7ca3da",
+    "category": "repositories",
+    "name": "github.com — \"default password\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"default password\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"default password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a86d90c6dd",
+    "category": "repositories",
+    "name": "github.com — \"temporary password\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"temporary password\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"temporary password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-3000fc6db8",
+    "category": "repositories",
+    "name": "github.com — \"password\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e31c955fcb",
+    "category": "repositories",
+    "name": "github.com — \"secret\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"secret\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e290f89c5e",
+    "category": "repositories",
+    "name": "github.com — \"api_key\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"api_key\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"api_key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d5cba31b27",
+    "category": "repositories",
+    "name": "github.com — \"token\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e7467a2aec",
+    "category": "repositories",
+    "name": "github.com — \"config\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"config\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-105ba8877b",
+    "category": "repositories",
+    "name": "github.com — \".env\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \".env\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \".env\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-53f64bf972",
+    "category": "repositories",
+    "name": "github.com — \"aws_secret\" + domínio",
+    "template": "site:github.com \"{DOMAIN}\" \"aws_secret\"",
+    "description": "Localizar conteúdo em github.com combinando o domínio-alvo com \"aws_secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "github.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2c417b29dd",
+    "category": "repositories",
+    "name": "Menções ao domínio em gitlab.com",
+    "template": "site:gitlab.com \"{DOMAIN}\"",
+    "description": "Localizar repositórios ou páginas em gitlab.com que mencionem o domínio-alvo.",
+    "severity": "LOW",
+    "tags": [
+      "repositories",
+      "gitlab.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0a3cfd6835",
+    "category": "repositories",
+    "name": "gitlab.com — \"confidential\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"confidential\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4823e7b546",
+    "category": "repositories",
+    "name": "gitlab.com — \"internal use only\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"internal use only\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c750bd4d68",
+    "category": "repositories",
+    "name": "gitlab.com — \"do not distribute\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"do not distribute\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"do not distribute\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-446623c8ea",
+    "category": "repositories",
+    "name": "gitlab.com — \"not for distribution\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"not for distribution\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"not for distribution\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-96ae5cbd30",
+    "category": "repositories",
+    "name": "gitlab.com — \"private\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"private\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"private\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b8eb6fc44d",
+    "category": "repositories",
+    "name": "gitlab.com — \"restricted\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"restricted\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"restricted\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-495242fe04",
+    "category": "repositories",
+    "name": "gitlab.com — \"proprietary\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"proprietary\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"proprietary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c532b4fe1a",
+    "category": "repositories",
+    "name": "gitlab.com — \"draft\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"draft\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-627457f45f",
+    "category": "repositories",
+    "name": "gitlab.com — \"internal\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"internal\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"internal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-38074170f3",
+    "category": "repositories",
+    "name": "gitlab.com — \"confidencial\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"confidencial\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"confidencial\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-28791c5b80",
+    "category": "repositories",
+    "name": "gitlab.com — \"uso interno\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"uso interno\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"uso interno\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0fdd78c2e4",
+    "category": "repositories",
+    "name": "gitlab.com — \"não distribuir\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"não distribuir\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"não distribuir\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2fe6902d63",
+    "category": "repositories",
+    "name": "gitlab.com — \"backup\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"backup\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"backup\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-97a266ad15",
+    "category": "repositories",
+    "name": "gitlab.com — \"database dump\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"database dump\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"database dump\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-dacc0421cd",
+    "category": "repositories",
+    "name": "gitlab.com — \"employee list\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"employee list\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-fc7333f352",
+    "category": "repositories",
+    "name": "gitlab.com — \"salary\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"salary\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-74b99ba0a9",
+    "category": "repositories",
+    "name": "gitlab.com — \"payroll\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"payroll\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"payroll\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2af8e2d690",
+    "category": "repositories",
+    "name": "gitlab.com — \"budget\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"budget\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c672b6cbcd",
+    "category": "repositories",
+    "name": "gitlab.com — \"contract\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"contract\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-7d65a1a35c",
+    "category": "repositories",
+    "name": "gitlab.com — \"invoice\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"invoice\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a404fab81f",
+    "category": "repositories",
+    "name": "gitlab.com — \"financial report\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"financial report\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"financial report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-440a1dcb24",
+    "category": "repositories",
+    "name": "gitlab.com — \"credentials\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-df8b6a22e2",
+    "category": "repositories",
+    "name": "gitlab.com — \"password list\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"password list\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"password list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-00a90b39f3",
+    "category": "repositories",
+    "name": "gitlab.com — \"api key\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"api key\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"api key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-04dc5aa56a",
+    "category": "repositories",
+    "name": "gitlab.com — \"secret key\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"secret key\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"secret key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f380c2a637",
+    "category": "repositories",
+    "name": "gitlab.com — \"access token\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"access token\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"access token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-25a5f871bc",
+    "category": "repositories",
+    "name": "gitlab.com — \"admin panel\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"admin panel\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"admin panel\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-64f0904499",
+    "category": "repositories",
+    "name": "gitlab.com — \"test environment\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"test environment\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"test environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-da3f7abcb1",
+    "category": "repositories",
+    "name": "gitlab.com — \"staging environment\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"staging environment\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"staging environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-58369501ed",
+    "category": "repositories",
+    "name": "gitlab.com — \"legacy system\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"legacy system\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"legacy system\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-48e50b6433",
+    "category": "repositories",
+    "name": "gitlab.com — \"not for public release\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"not for public release\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"not for public release\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-001a76182e",
+    "category": "repositories",
+    "name": "gitlab.com — \"internal memo\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"internal memo\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"internal memo\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d2258ad510",
+    "category": "repositories",
+    "name": "gitlab.com — \"internal only\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"internal only\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"internal only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-fb07510690",
+    "category": "repositories",
+    "name": "gitlab.com — \"strictly confidential\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"strictly confidential\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"strictly confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a953b2d824",
+    "category": "repositories",
+    "name": "gitlab.com — \"personal data\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"personal data\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"personal data\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-082b81a3fb",
+    "category": "repositories",
+    "name": "gitlab.com — \"sensitive information\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"sensitive information\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"sensitive information\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-3f31184546",
+    "category": "repositories",
+    "name": "gitlab.com — \"customer list\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"customer list\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"customer list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4d72bcdbf8",
+    "category": "repositories",
+    "name": "gitlab.com — \"vendor agreement\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"vendor agreement\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"vendor agreement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2ea905d2d9",
+    "category": "repositories",
+    "name": "gitlab.com — \"nda\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"nda\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"nda\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a3c3f153ae",
+    "category": "repositories",
+    "name": "gitlab.com — \"non-disclosure\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"non-disclosure\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"non-disclosure\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2ee8294621",
+    "category": "repositories",
+    "name": "gitlab.com — \"org chart\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"org chart\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-3d9d1a757f",
+    "category": "repositories",
+    "name": "gitlab.com — \"board meeting\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"board meeting\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"board meeting\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-bb38f4d918",
+    "category": "repositories",
+    "name": "gitlab.com — \"audit report\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"audit report\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"audit report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-fa620a036d",
+    "category": "repositories",
+    "name": "gitlab.com — \"penetration test report\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"penetration test report\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"penetration test report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b0942e107e",
+    "category": "repositories",
+    "name": "gitlab.com — \"security assessment\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"security assessment\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"security assessment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-19668df7cd",
+    "category": "repositories",
+    "name": "gitlab.com — \"incident report\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"incident report\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"incident report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-21728c9a7a",
+    "category": "repositories",
+    "name": "gitlab.com — \"network diagram\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"network diagram\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"network diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-81ff71003f",
+    "category": "repositories",
+    "name": "gitlab.com — \"architecture diagram\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"architecture diagram\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"architecture diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2e89c806de",
+    "category": "repositories",
+    "name": "gitlab.com — \"source code\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"source code\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"source code\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-03ef67a0d5",
+    "category": "repositories",
+    "name": "gitlab.com — \"master password\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"master password\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"master password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-29814c5bd9",
+    "category": "repositories",
+    "name": "gitlab.com — \"root password\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"root password\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"root password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a7e392f204",
+    "category": "repositories",
+    "name": "gitlab.com — \"default password\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"default password\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"default password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6665a31ffc",
+    "category": "repositories",
+    "name": "gitlab.com — \"temporary password\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"temporary password\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"temporary password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0fe798ba97",
+    "category": "repositories",
+    "name": "gitlab.com — \"password\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-22bec8083c",
+    "category": "repositories",
+    "name": "gitlab.com — \"secret\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"secret\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0a40b5c096",
+    "category": "repositories",
+    "name": "gitlab.com — \"api_key\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"api_key\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"api_key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-634fb4dae7",
+    "category": "repositories",
+    "name": "gitlab.com — \"token\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a6312589b6",
+    "category": "repositories",
+    "name": "gitlab.com — \"config\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"config\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d3cce97dfb",
+    "category": "repositories",
+    "name": "gitlab.com — \".env\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \".env\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \".env\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a671f45b1e",
+    "category": "repositories",
+    "name": "gitlab.com — \"aws_secret\" + domínio",
+    "template": "site:gitlab.com \"{DOMAIN}\" \"aws_secret\"",
+    "description": "Localizar conteúdo em gitlab.com combinando o domínio-alvo com \"aws_secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "gitlab.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-eadfc19ed0",
+    "category": "repositories",
+    "name": "Menções ao domínio em bitbucket.org",
+    "template": "site:bitbucket.org \"{DOMAIN}\"",
+    "description": "Localizar repositórios ou páginas em bitbucket.org que mencionem o domínio-alvo.",
+    "severity": "LOW",
+    "tags": [
+      "repositories",
+      "bitbucket.org"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b7d776e3e5",
+    "category": "repositories",
+    "name": "bitbucket.org — \"confidential\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"confidential\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-99f03ddaeb",
+    "category": "repositories",
+    "name": "bitbucket.org — \"internal use only\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"internal use only\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-40bb92764e",
+    "category": "repositories",
+    "name": "bitbucket.org — \"do not distribute\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"do not distribute\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"do not distribute\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b313cabe95",
+    "category": "repositories",
+    "name": "bitbucket.org — \"not for distribution\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"not for distribution\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"not for distribution\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e16599897a",
+    "category": "repositories",
+    "name": "bitbucket.org — \"private\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"private\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"private\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2789b23084",
+    "category": "repositories",
+    "name": "bitbucket.org — \"restricted\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"restricted\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"restricted\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-abd577ef5c",
+    "category": "repositories",
+    "name": "bitbucket.org — \"proprietary\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"proprietary\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"proprietary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-bbfbc05f7b",
+    "category": "repositories",
+    "name": "bitbucket.org — \"draft\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"draft\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-35dcb071d7",
+    "category": "repositories",
+    "name": "bitbucket.org — \"internal\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"internal\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"internal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-7e4eb91e77",
+    "category": "repositories",
+    "name": "bitbucket.org — \"confidencial\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"confidencial\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"confidencial\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a22b64b434",
+    "category": "repositories",
+    "name": "bitbucket.org — \"uso interno\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"uso interno\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"uso interno\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a6fd476a1c",
+    "category": "repositories",
+    "name": "bitbucket.org — \"não distribuir\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"não distribuir\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"não distribuir\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2abc0a1683",
+    "category": "repositories",
+    "name": "bitbucket.org — \"backup\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"backup\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"backup\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-95526d814e",
+    "category": "repositories",
+    "name": "bitbucket.org — \"database dump\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"database dump\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"database dump\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6b0419c35c",
+    "category": "repositories",
+    "name": "bitbucket.org — \"employee list\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"employee list\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9d9cbd2f16",
+    "category": "repositories",
+    "name": "bitbucket.org — \"salary\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"salary\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ec0bef7c92",
+    "category": "repositories",
+    "name": "bitbucket.org — \"payroll\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"payroll\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"payroll\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4a43932e52",
+    "category": "repositories",
+    "name": "bitbucket.org — \"budget\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"budget\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-177dc84f69",
+    "category": "repositories",
+    "name": "bitbucket.org — \"contract\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"contract\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-caaacb7e5f",
+    "category": "repositories",
+    "name": "bitbucket.org — \"invoice\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"invoice\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e1423504f4",
+    "category": "repositories",
+    "name": "bitbucket.org — \"financial report\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"financial report\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"financial report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b2081a480e",
+    "category": "repositories",
+    "name": "bitbucket.org — \"credentials\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"credentials\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-8be40f371f",
+    "category": "repositories",
+    "name": "bitbucket.org — \"password list\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"password list\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"password list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c2fb100f61",
+    "category": "repositories",
+    "name": "bitbucket.org — \"api key\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"api key\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"api key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-576007e0d4",
+    "category": "repositories",
+    "name": "bitbucket.org — \"secret key\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"secret key\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"secret key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d549edcb39",
+    "category": "repositories",
+    "name": "bitbucket.org — \"access token\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"access token\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"access token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-61d9c5eb20",
+    "category": "repositories",
+    "name": "bitbucket.org — \"admin panel\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"admin panel\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"admin panel\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ac39cd744d",
+    "category": "repositories",
+    "name": "bitbucket.org — \"test environment\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"test environment\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"test environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0874b91aa5",
+    "category": "repositories",
+    "name": "bitbucket.org — \"staging environment\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"staging environment\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"staging environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5253d935dd",
+    "category": "repositories",
+    "name": "bitbucket.org — \"legacy system\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"legacy system\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"legacy system\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-20436b0b14",
+    "category": "repositories",
+    "name": "bitbucket.org — \"not for public release\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"not for public release\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"not for public release\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ae6f079f80",
+    "category": "repositories",
+    "name": "bitbucket.org — \"internal memo\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"internal memo\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"internal memo\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ad391ec11a",
+    "category": "repositories",
+    "name": "bitbucket.org — \"internal only\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"internal only\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"internal only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-8382391538",
+    "category": "repositories",
+    "name": "bitbucket.org — \"strictly confidential\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"strictly confidential\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"strictly confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4b3c24345a",
+    "category": "repositories",
+    "name": "bitbucket.org — \"personal data\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"personal data\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"personal data\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-095ec6dc67",
+    "category": "repositories",
+    "name": "bitbucket.org — \"sensitive information\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"sensitive information\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"sensitive information\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-393d5d16b0",
+    "category": "repositories",
+    "name": "bitbucket.org — \"customer list\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"customer list\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"customer list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4d727d5964",
+    "category": "repositories",
+    "name": "bitbucket.org — \"vendor agreement\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"vendor agreement\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"vendor agreement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5a09413456",
+    "category": "repositories",
+    "name": "bitbucket.org — \"nda\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"nda\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"nda\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d473c4cd12",
+    "category": "repositories",
+    "name": "bitbucket.org — \"non-disclosure\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"non-disclosure\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"non-disclosure\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-7fb74eccb0",
+    "category": "repositories",
+    "name": "bitbucket.org — \"org chart\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"org chart\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0481b99102",
+    "category": "repositories",
+    "name": "bitbucket.org — \"board meeting\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"board meeting\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"board meeting\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-042e3f52fd",
+    "category": "repositories",
+    "name": "bitbucket.org — \"audit report\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"audit report\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"audit report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1ee034ba7e",
+    "category": "repositories",
+    "name": "bitbucket.org — \"penetration test report\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"penetration test report\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"penetration test report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2f2927e212",
+    "category": "repositories",
+    "name": "bitbucket.org — \"security assessment\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"security assessment\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"security assessment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e284d44238",
+    "category": "repositories",
+    "name": "bitbucket.org — \"incident report\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"incident report\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"incident report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a9fd400dfd",
+    "category": "repositories",
+    "name": "bitbucket.org — \"network diagram\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"network diagram\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"network diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-fe436a5155",
+    "category": "repositories",
+    "name": "bitbucket.org — \"architecture diagram\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"architecture diagram\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"architecture diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f91d0522c7",
+    "category": "repositories",
+    "name": "bitbucket.org — \"source code\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"source code\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"source code\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5dc6ca3110",
+    "category": "repositories",
+    "name": "bitbucket.org — \"master password\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"master password\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"master password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1224a92911",
+    "category": "repositories",
+    "name": "bitbucket.org — \"root password\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"root password\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"root password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-140e5ec615",
+    "category": "repositories",
+    "name": "bitbucket.org — \"default password\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"default password\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"default password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-faace7fc37",
+    "category": "repositories",
+    "name": "bitbucket.org — \"temporary password\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"temporary password\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"temporary password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f7340ba447",
+    "category": "repositories",
+    "name": "bitbucket.org — \"password\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-66d1b422d7",
+    "category": "repositories",
+    "name": "bitbucket.org — \"secret\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"secret\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-32489930aa",
+    "category": "repositories",
+    "name": "bitbucket.org — \"api_key\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"api_key\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"api_key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-608af44cf5",
+    "category": "repositories",
+    "name": "bitbucket.org — \"token\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6609b6f647",
+    "category": "repositories",
+    "name": "bitbucket.org — \"config\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"config\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b500cadc58",
+    "category": "repositories",
+    "name": "bitbucket.org — \".env\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \".env\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \".env\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9df21d84b0",
+    "category": "repositories",
+    "name": "bitbucket.org — \"aws_secret\" + domínio",
+    "template": "site:bitbucket.org \"{DOMAIN}\" \"aws_secret\"",
+    "description": "Localizar conteúdo em bitbucket.org combinando o domínio-alvo com \"aws_secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "bitbucket.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-8ac2ec2b5f",
+    "category": "repositories",
+    "name": "Menções ao domínio em sourceforge.net",
+    "template": "site:sourceforge.net \"{DOMAIN}\"",
+    "description": "Localizar repositórios ou páginas em sourceforge.net que mencionem o domínio-alvo.",
+    "severity": "LOW",
+    "tags": [
+      "repositories",
+      "sourceforge.net"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b8bb1e31fb",
+    "category": "repositories",
+    "name": "sourceforge.net — \"confidential\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"confidential\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9cce8421bd",
+    "category": "repositories",
+    "name": "sourceforge.net — \"internal use only\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"internal use only\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b82bc6c1cd",
+    "category": "repositories",
+    "name": "sourceforge.net — \"do not distribute\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"do not distribute\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"do not distribute\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-3adc10d2a4",
+    "category": "repositories",
+    "name": "sourceforge.net — \"not for distribution\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"not for distribution\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"not for distribution\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a91eb780aa",
+    "category": "repositories",
+    "name": "sourceforge.net — \"private\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"private\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"private\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9e1c1b5963",
+    "category": "repositories",
+    "name": "sourceforge.net — \"restricted\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"restricted\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"restricted\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-86456f73a8",
+    "category": "repositories",
+    "name": "sourceforge.net — \"proprietary\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"proprietary\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"proprietary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-78e383b083",
+    "category": "repositories",
+    "name": "sourceforge.net — \"draft\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"draft\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-65456dcacf",
+    "category": "repositories",
+    "name": "sourceforge.net — \"internal\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"internal\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"internal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d47a088280",
+    "category": "repositories",
+    "name": "sourceforge.net — \"confidencial\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"confidencial\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"confidencial\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-81e8295d9b",
+    "category": "repositories",
+    "name": "sourceforge.net — \"uso interno\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"uso interno\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"uso interno\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-63f08efe25",
+    "category": "repositories",
+    "name": "sourceforge.net — \"não distribuir\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"não distribuir\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"não distribuir\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c248c02517",
+    "category": "repositories",
+    "name": "sourceforge.net — \"backup\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"backup\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"backup\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0f8eb47d8e",
+    "category": "repositories",
+    "name": "sourceforge.net — \"database dump\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"database dump\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"database dump\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-34319db5a1",
+    "category": "repositories",
+    "name": "sourceforge.net — \"employee list\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"employee list\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a11a9f0f0c",
+    "category": "repositories",
+    "name": "sourceforge.net — \"salary\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"salary\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-3c1ba7b0b0",
+    "category": "repositories",
+    "name": "sourceforge.net — \"payroll\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"payroll\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"payroll\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2351a86b4c",
+    "category": "repositories",
+    "name": "sourceforge.net — \"budget\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"budget\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-54dc848599",
+    "category": "repositories",
+    "name": "sourceforge.net — \"contract\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"contract\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-49a15fb030",
+    "category": "repositories",
+    "name": "sourceforge.net — \"invoice\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"invoice\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-944e02b40d",
+    "category": "repositories",
+    "name": "sourceforge.net — \"financial report\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"financial report\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"financial report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c0053484b3",
+    "category": "repositories",
+    "name": "sourceforge.net — \"credentials\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"credentials\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-922b98a885",
+    "category": "repositories",
+    "name": "sourceforge.net — \"password list\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"password list\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"password list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-16d4066461",
+    "category": "repositories",
+    "name": "sourceforge.net — \"api key\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"api key\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"api key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d5b577c4c1",
+    "category": "repositories",
+    "name": "sourceforge.net — \"secret key\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"secret key\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"secret key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b4d9e9ca1c",
+    "category": "repositories",
+    "name": "sourceforge.net — \"access token\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"access token\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"access token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-36b5b63282",
+    "category": "repositories",
+    "name": "sourceforge.net — \"admin panel\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"admin panel\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"admin panel\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2776ffeee7",
+    "category": "repositories",
+    "name": "sourceforge.net — \"test environment\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"test environment\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"test environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6fc3666173",
+    "category": "repositories",
+    "name": "sourceforge.net — \"staging environment\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"staging environment\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"staging environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f2510ed97e",
+    "category": "repositories",
+    "name": "sourceforge.net — \"legacy system\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"legacy system\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"legacy system\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-50bd4954be",
+    "category": "repositories",
+    "name": "sourceforge.net — \"not for public release\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"not for public release\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"not for public release\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f15b22de62",
+    "category": "repositories",
+    "name": "sourceforge.net — \"internal memo\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"internal memo\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"internal memo\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-11ca3a6593",
+    "category": "repositories",
+    "name": "sourceforge.net — \"internal only\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"internal only\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"internal only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-62b3fc595c",
+    "category": "repositories",
+    "name": "sourceforge.net — \"strictly confidential\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"strictly confidential\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"strictly confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0105d5f857",
+    "category": "repositories",
+    "name": "sourceforge.net — \"personal data\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"personal data\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"personal data\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-28dca27421",
+    "category": "repositories",
+    "name": "sourceforge.net — \"sensitive information\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"sensitive information\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"sensitive information\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b32cea7e0b",
+    "category": "repositories",
+    "name": "sourceforge.net — \"customer list\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"customer list\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"customer list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-79185402c7",
+    "category": "repositories",
+    "name": "sourceforge.net — \"vendor agreement\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"vendor agreement\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"vendor agreement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6c40efccfa",
+    "category": "repositories",
+    "name": "sourceforge.net — \"nda\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"nda\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"nda\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d554bbb73c",
+    "category": "repositories",
+    "name": "sourceforge.net — \"non-disclosure\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"non-disclosure\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"non-disclosure\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-79f8932f5a",
+    "category": "repositories",
+    "name": "sourceforge.net — \"org chart\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"org chart\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-50c0081950",
+    "category": "repositories",
+    "name": "sourceforge.net — \"board meeting\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"board meeting\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"board meeting\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-7e368b8c8d",
+    "category": "repositories",
+    "name": "sourceforge.net — \"audit report\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"audit report\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"audit report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c6393ea3c2",
+    "category": "repositories",
+    "name": "sourceforge.net — \"penetration test report\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"penetration test report\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"penetration test report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-67feac1f03",
+    "category": "repositories",
+    "name": "sourceforge.net — \"security assessment\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"security assessment\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"security assessment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-7bac5ab304",
+    "category": "repositories",
+    "name": "sourceforge.net — \"incident report\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"incident report\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"incident report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-075eb41a45",
+    "category": "repositories",
+    "name": "sourceforge.net — \"network diagram\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"network diagram\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"network diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-186fb95c52",
+    "category": "repositories",
+    "name": "sourceforge.net — \"architecture diagram\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"architecture diagram\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"architecture diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6ea098b8d4",
+    "category": "repositories",
+    "name": "sourceforge.net — \"source code\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"source code\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"source code\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-eb1c03b83b",
+    "category": "repositories",
+    "name": "sourceforge.net — \"master password\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"master password\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"master password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c82acdf722",
+    "category": "repositories",
+    "name": "sourceforge.net — \"root password\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"root password\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"root password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ec5ed94309",
+    "category": "repositories",
+    "name": "sourceforge.net — \"default password\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"default password\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"default password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0b769397a6",
+    "category": "repositories",
+    "name": "sourceforge.net — \"temporary password\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"temporary password\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"temporary password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-835957a286",
+    "category": "repositories",
+    "name": "sourceforge.net — \"password\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c316f1fa50",
+    "category": "repositories",
+    "name": "sourceforge.net — \"secret\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"secret\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-14b1cfe3ae",
+    "category": "repositories",
+    "name": "sourceforge.net — \"api_key\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"api_key\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"api_key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e12ba026e7",
+    "category": "repositories",
+    "name": "sourceforge.net — \"token\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-cc1001147e",
+    "category": "repositories",
+    "name": "sourceforge.net — \"config\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"config\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-20350cd869",
+    "category": "repositories",
+    "name": "sourceforge.net — \".env\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \".env\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \".env\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-74e9442d2b",
+    "category": "repositories",
+    "name": "sourceforge.net — \"aws_secret\" + domínio",
+    "template": "site:sourceforge.net \"{DOMAIN}\" \"aws_secret\"",
+    "description": "Localizar conteúdo em sourceforge.net combinando o domínio-alvo com \"aws_secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "sourceforge.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a4240a7878",
+    "category": "repositories",
+    "name": "Menções ao domínio em codeberg.org",
+    "template": "site:codeberg.org \"{DOMAIN}\"",
+    "description": "Localizar repositórios ou páginas em codeberg.org que mencionem o domínio-alvo.",
+    "severity": "LOW",
+    "tags": [
+      "repositories",
+      "codeberg.org"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a0cb10b6b0",
+    "category": "repositories",
+    "name": "codeberg.org — \"confidential\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"confidential\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-e4ed9b7e0d",
+    "category": "repositories",
+    "name": "codeberg.org — \"internal use only\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"internal use only\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"internal use only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5fae1fe11a",
+    "category": "repositories",
+    "name": "codeberg.org — \"do not distribute\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"do not distribute\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"do not distribute\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-8136b2cc1e",
+    "category": "repositories",
+    "name": "codeberg.org — \"not for distribution\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"not for distribution\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"not for distribution\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-68b9930650",
+    "category": "repositories",
+    "name": "codeberg.org — \"private\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"private\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"private\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4355d4cdfa",
+    "category": "repositories",
+    "name": "codeberg.org — \"restricted\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"restricted\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"restricted\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1145f35c97",
+    "category": "repositories",
+    "name": "codeberg.org — \"proprietary\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"proprietary\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"proprietary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4c21303d0d",
+    "category": "repositories",
+    "name": "codeberg.org — \"draft\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"draft\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"draft\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f1b89d0e2d",
+    "category": "repositories",
+    "name": "codeberg.org — \"internal\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"internal\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"internal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-60ffc0f04e",
+    "category": "repositories",
+    "name": "codeberg.org — \"confidencial\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"confidencial\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"confidencial\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0ba069bbb1",
+    "category": "repositories",
+    "name": "codeberg.org — \"uso interno\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"uso interno\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"uso interno\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0cd610e764",
+    "category": "repositories",
+    "name": "codeberg.org — \"não distribuir\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"não distribuir\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"não distribuir\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-d757956650",
+    "category": "repositories",
+    "name": "codeberg.org — \"backup\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"backup\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"backup\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-81ff22708a",
+    "category": "repositories",
+    "name": "codeberg.org — \"database dump\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"database dump\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"database dump\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-59eaa5523e",
+    "category": "repositories",
+    "name": "codeberg.org — \"employee list\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"employee list\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"employee list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5403e94f18",
+    "category": "repositories",
+    "name": "codeberg.org — \"salary\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"salary\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"salary\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1e573249ed",
+    "category": "repositories",
+    "name": "codeberg.org — \"payroll\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"payroll\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"payroll\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-74b29f9231",
+    "category": "repositories",
+    "name": "codeberg.org — \"budget\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"budget\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"budget\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-871776e40f",
+    "category": "repositories",
+    "name": "codeberg.org — \"contract\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"contract\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"contract\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-4d3186bfc2",
+    "category": "repositories",
+    "name": "codeberg.org — \"invoice\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"invoice\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"invoice\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-91446c1d84",
+    "category": "repositories",
+    "name": "codeberg.org — \"financial report\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"financial report\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"financial report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-716e7d5924",
+    "category": "repositories",
+    "name": "codeberg.org — \"credentials\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"credentials\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-02ad116960",
+    "category": "repositories",
+    "name": "codeberg.org — \"password list\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"password list\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"password list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f57c7e5c95",
+    "category": "repositories",
+    "name": "codeberg.org — \"api key\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"api key\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"api key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-06f82a3299",
+    "category": "repositories",
+    "name": "codeberg.org — \"secret key\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"secret key\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"secret key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-740a3de090",
+    "category": "repositories",
+    "name": "codeberg.org — \"access token\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"access token\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"access token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-82cc8c4cb0",
+    "category": "repositories",
+    "name": "codeberg.org — \"admin panel\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"admin panel\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"admin panel\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-01f89e4a74",
+    "category": "repositories",
+    "name": "codeberg.org — \"test environment\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"test environment\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"test environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-5a669d8398",
+    "category": "repositories",
+    "name": "codeberg.org — \"staging environment\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"staging environment\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"staging environment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9c0ab280d3",
+    "category": "repositories",
+    "name": "codeberg.org — \"legacy system\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"legacy system\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"legacy system\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f3041f9cb5",
+    "category": "repositories",
+    "name": "codeberg.org — \"not for public release\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"not for public release\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"not for public release\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-61d0a508af",
+    "category": "repositories",
+    "name": "codeberg.org — \"internal memo\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"internal memo\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"internal memo\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-bc76085a12",
+    "category": "repositories",
+    "name": "codeberg.org — \"internal only\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"internal only\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"internal only\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1e0e572b7e",
+    "category": "repositories",
+    "name": "codeberg.org — \"strictly confidential\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"strictly confidential\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"strictly confidential\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c3ba110173",
+    "category": "repositories",
+    "name": "codeberg.org — \"personal data\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"personal data\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"personal data\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-391f7caa10",
+    "category": "repositories",
+    "name": "codeberg.org — \"sensitive information\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"sensitive information\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"sensitive information\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-f76968d546",
+    "category": "repositories",
+    "name": "codeberg.org — \"customer list\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"customer list\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"customer list\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-528e3a2b87",
+    "category": "repositories",
+    "name": "codeberg.org — \"vendor agreement\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"vendor agreement\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"vendor agreement\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-b759e41159",
+    "category": "repositories",
+    "name": "codeberg.org — \"nda\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"nda\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"nda\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-3ee9dcea43",
+    "category": "repositories",
+    "name": "codeberg.org — \"non-disclosure\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"non-disclosure\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"non-disclosure\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-70dae65579",
+    "category": "repositories",
+    "name": "codeberg.org — \"org chart\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"org chart\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"org chart\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-896e771522",
+    "category": "repositories",
+    "name": "codeberg.org — \"board meeting\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"board meeting\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"board meeting\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-a1499ca0ac",
+    "category": "repositories",
+    "name": "codeberg.org — \"audit report\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"audit report\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"audit report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6bcb3ef75d",
+    "category": "repositories",
+    "name": "codeberg.org — \"penetration test report\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"penetration test report\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"penetration test report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-acf3e19f17",
+    "category": "repositories",
+    "name": "codeberg.org — \"security assessment\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"security assessment\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"security assessment\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-2dd6039458",
+    "category": "repositories",
+    "name": "codeberg.org — \"incident report\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"incident report\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"incident report\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-c3eb1c6c41",
+    "category": "repositories",
+    "name": "codeberg.org — \"network diagram\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"network diagram\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"network diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-1b4f57e84c",
+    "category": "repositories",
+    "name": "codeberg.org — \"architecture diagram\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"architecture diagram\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"architecture diagram\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-3c42309720",
+    "category": "repositories",
+    "name": "codeberg.org — \"source code\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"source code\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"source code\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ad92c196f7",
+    "category": "repositories",
+    "name": "codeberg.org — \"master password\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"master password\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"master password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-0284661df4",
+    "category": "repositories",
+    "name": "codeberg.org — \"root password\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"root password\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"root password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-30d5c8b2ec",
+    "category": "repositories",
+    "name": "codeberg.org — \"default password\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"default password\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"default password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-529e1c2964",
+    "category": "repositories",
+    "name": "codeberg.org — \"temporary password\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"temporary password\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"temporary password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-bb5211407f",
+    "category": "repositories",
+    "name": "codeberg.org — \"password\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-6ad3dfec1c",
+    "category": "repositories",
+    "name": "codeberg.org — \"secret\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"secret\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ef764e345a",
+    "category": "repositories",
+    "name": "codeberg.org — \"api_key\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"api_key\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"api_key\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-fb27505186",
+    "category": "repositories",
+    "name": "codeberg.org — \"token\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"token\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-9d5df9489f",
+    "category": "repositories",
+    "name": "codeberg.org — \"config\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"config\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-21f5b8276c",
+    "category": "repositories",
+    "name": "codeberg.org — \".env\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \".env\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \".env\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "REPO-ed6aa8a07c",
+    "category": "repositories",
+    "name": "codeberg.org — \"aws_secret\" + domínio",
+    "template": "site:codeberg.org \"{DOMAIN}\" \"aws_secret\"",
+    "description": "Localizar conteúdo em codeberg.org combinando o domínio-alvo com \"aws_secret\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "repositories",
+      "codeberg.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

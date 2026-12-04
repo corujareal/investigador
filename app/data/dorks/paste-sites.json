@@ -1,0 +1,2792 @@
+[
+  {
+    "id": "PAST-0402f7c118",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em pastebin.com",
+    "template": "site:pastebin.com \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em pastebin.com que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "pastebin.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-077e91a3bf",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"password\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-ce35b590ab",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"leak\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-01e514ba04",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"dump\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-124e0b2180",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"credentials\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6cce0ca219",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"email\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-a45d8129b2",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"database\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-55ef9af312",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"combo\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c58202d400",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"config\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-768e7dcf1e",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"token\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-163939a639",
+    "category": "paste-sites",
+    "name": "pastebin.com — \"breach\" + domínio",
+    "template": "site:pastebin.com \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em pastebin.com combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "pastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d725ba5fd1",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em paste.ee",
+    "template": "site:paste.ee \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em paste.ee que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "paste.ee"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-894571cd24",
+    "category": "paste-sites",
+    "name": "paste.ee — \"password\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-47d577aa5e",
+    "category": "paste-sites",
+    "name": "paste.ee — \"leak\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-baa48ed7b1",
+    "category": "paste-sites",
+    "name": "paste.ee — \"dump\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b05377d46c",
+    "category": "paste-sites",
+    "name": "paste.ee — \"credentials\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-aa9118e898",
+    "category": "paste-sites",
+    "name": "paste.ee — \"email\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-e3ade0e387",
+    "category": "paste-sites",
+    "name": "paste.ee — \"database\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-54109a891d",
+    "category": "paste-sites",
+    "name": "paste.ee — \"combo\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-63bc3cac75",
+    "category": "paste-sites",
+    "name": "paste.ee — \"config\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-a52026e20f",
+    "category": "paste-sites",
+    "name": "paste.ee — \"token\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-e2cc1756de",
+    "category": "paste-sites",
+    "name": "paste.ee — \"breach\" + domínio",
+    "template": "site:paste.ee \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em paste.ee combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.ee",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-147449f9c7",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em ghostbin.com",
+    "template": "site:ghostbin.com \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em ghostbin.com que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "ghostbin.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6baa9d8244",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"password\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-ccbfe03502",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"leak\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-da2c1661d0",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"dump\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6b44ef7f17",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"credentials\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-e75b86e58f",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"email\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c63f6de036",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"database\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-95f749970e",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"combo\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-025b774aef",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"config\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-cd975e648f",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"token\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-7cb226e8ae",
+    "category": "paste-sites",
+    "name": "ghostbin.com — \"breach\" + domínio",
+    "template": "site:ghostbin.com \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em ghostbin.com combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ghostbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-a57a4d2bad",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em controlc.com",
+    "template": "site:controlc.com \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em controlc.com que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "controlc.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-e66474ccd2",
+    "category": "paste-sites",
+    "name": "controlc.com — \"password\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-4bda5d17f8",
+    "category": "paste-sites",
+    "name": "controlc.com — \"leak\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-2be27ccfee",
+    "category": "paste-sites",
+    "name": "controlc.com — \"dump\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-42fb39a38e",
+    "category": "paste-sites",
+    "name": "controlc.com — \"credentials\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d9a423e518",
+    "category": "paste-sites",
+    "name": "controlc.com — \"email\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-edbbf5b22a",
+    "category": "paste-sites",
+    "name": "controlc.com — \"database\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-542b4cebd1",
+    "category": "paste-sites",
+    "name": "controlc.com — \"combo\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-9dedf8c84f",
+    "category": "paste-sites",
+    "name": "controlc.com — \"config\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-1925dd2d6b",
+    "category": "paste-sites",
+    "name": "controlc.com — \"token\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-8e7e7a915a",
+    "category": "paste-sites",
+    "name": "controlc.com — \"breach\" + domínio",
+    "template": "site:controlc.com \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em controlc.com combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "controlc.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-df36837983",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em justpaste.it",
+    "template": "site:justpaste.it \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em justpaste.it que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "justpaste.it"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-797be005a3",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"password\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b33f7dcd4f",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"leak\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-8f97be9895",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"dump\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-656718799a",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"credentials\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-4995d64d35",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"email\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-4f61c528d4",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"database\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6911d8d70b",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"combo\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-56c2d768ff",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"config\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-99761fadf5",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"token\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-f55115f672",
+    "category": "paste-sites",
+    "name": "justpaste.it — \"breach\" + domínio",
+    "template": "site:justpaste.it \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em justpaste.it combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "justpaste.it",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-57d126c2eb",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em rentry.co",
+    "template": "site:rentry.co \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em rentry.co que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "rentry.co"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-e1b3f47791",
+    "category": "paste-sites",
+    "name": "rentry.co — \"password\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-2af81e6a8a",
+    "category": "paste-sites",
+    "name": "rentry.co — \"leak\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d2a195af78",
+    "category": "paste-sites",
+    "name": "rentry.co — \"dump\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-09507699b7",
+    "category": "paste-sites",
+    "name": "rentry.co — \"credentials\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-13589a3743",
+    "category": "paste-sites",
+    "name": "rentry.co — \"email\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-80ae350c3f",
+    "category": "paste-sites",
+    "name": "rentry.co — \"database\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c4057ed123",
+    "category": "paste-sites",
+    "name": "rentry.co — \"combo\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-aa3686b6d6",
+    "category": "paste-sites",
+    "name": "rentry.co — \"config\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b3df71a653",
+    "category": "paste-sites",
+    "name": "rentry.co — \"token\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b51fbdceb3",
+    "category": "paste-sites",
+    "name": "rentry.co — \"breach\" + domínio",
+    "template": "site:rentry.co \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em rentry.co combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "rentry.co",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-eaa5a9e3e2",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em paste2.org",
+    "template": "site:paste2.org \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em paste2.org que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "paste2.org"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-15d181dfaf",
+    "category": "paste-sites",
+    "name": "paste2.org — \"password\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-4c797949a8",
+    "category": "paste-sites",
+    "name": "paste2.org — \"leak\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-20a918daf6",
+    "category": "paste-sites",
+    "name": "paste2.org — \"dump\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-8fb73e05ad",
+    "category": "paste-sites",
+    "name": "paste2.org — \"credentials\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-2ac6f8e4bf",
+    "category": "paste-sites",
+    "name": "paste2.org — \"email\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-7ee87079ef",
+    "category": "paste-sites",
+    "name": "paste2.org — \"database\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-ddaed92b6b",
+    "category": "paste-sites",
+    "name": "paste2.org — \"combo\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-870b140efb",
+    "category": "paste-sites",
+    "name": "paste2.org — \"config\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b97011a695",
+    "category": "paste-sites",
+    "name": "paste2.org — \"token\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-49499daa20",
+    "category": "paste-sites",
+    "name": "paste2.org — \"breach\" + domínio",
+    "template": "site:paste2.org \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em paste2.org combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste2.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-aff8ef45fc",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em hastebin.com",
+    "template": "site:hastebin.com \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em hastebin.com que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "hastebin.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-5855db0401",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"password\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d8724e2704",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"leak\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6258ed61cd",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"dump\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d5a83a2366",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"credentials\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d28409b476",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"email\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-1879bb3aab",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"database\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b3d1ca9a25",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"combo\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-43144970e9",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"config\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-431ae8324a",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"token\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b75b1567a7",
+    "category": "paste-sites",
+    "name": "hastebin.com — \"breach\" + domínio",
+    "template": "site:hastebin.com \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em hastebin.com combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "hastebin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-dbcb450377",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em dpaste.com",
+    "template": "site:dpaste.com \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em dpaste.com que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "dpaste.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-8d96cad944",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"password\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-de5f550c83",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"leak\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-7db0c30f14",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"dump\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6bd39ac7d3",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"credentials\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-7057d45c83",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"email\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-78fdb33acd",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"database\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c5994917a8",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"combo\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-4d8d081f4b",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"config\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c4a501056a",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"token\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6282a0f428",
+    "category": "paste-sites",
+    "name": "dpaste.com — \"breach\" + domínio",
+    "template": "site:dpaste.com \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em dpaste.com combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "dpaste.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-e7a4c0097a",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em ideone.com",
+    "template": "site:ideone.com \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em ideone.com que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "ideone.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-09c2dad3c8",
+    "category": "paste-sites",
+    "name": "ideone.com — \"password\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-2351ed4915",
+    "category": "paste-sites",
+    "name": "ideone.com — \"leak\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-dc4bb706a7",
+    "category": "paste-sites",
+    "name": "ideone.com — \"dump\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c071207243",
+    "category": "paste-sites",
+    "name": "ideone.com — \"credentials\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-471d9bcb31",
+    "category": "paste-sites",
+    "name": "ideone.com — \"email\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-20b6ecdaa6",
+    "category": "paste-sites",
+    "name": "ideone.com — \"database\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b703f64848",
+    "category": "paste-sites",
+    "name": "ideone.com — \"combo\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-abce5cf142",
+    "category": "paste-sites",
+    "name": "ideone.com — \"config\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-2083c36dab",
+    "category": "paste-sites",
+    "name": "ideone.com — \"token\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-77046384a7",
+    "category": "paste-sites",
+    "name": "ideone.com — \"breach\" + domínio",
+    "template": "site:ideone.com \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em ideone.com combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "ideone.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-1b4a0de107",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em paste.debian.net",
+    "template": "site:paste.debian.net \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em paste.debian.net que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "paste.debian.net"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-8317afc0b2",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"password\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-5dd8f57877",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"leak\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-1aa1d6301a",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"dump\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d7e0bde10d",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"credentials\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-00d3aa8eae",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"email\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-2db70b59d5",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"database\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-fb83e51cc6",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"combo\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-15089e54b0",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"config\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-df752f2f18",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"token\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-df36cd4e82",
+    "category": "paste-sites",
+    "name": "paste.debian.net — \"breach\" + domínio",
+    "template": "site:paste.debian.net \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em paste.debian.net combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.debian.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-16befd3f5e",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em 0bin.net",
+    "template": "site:0bin.net \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em 0bin.net que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "0bin.net"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-592907dfd3",
+    "category": "paste-sites",
+    "name": "0bin.net — \"password\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-d2937191a5",
+    "category": "paste-sites",
+    "name": "0bin.net — \"leak\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c5a3f61d06",
+    "category": "paste-sites",
+    "name": "0bin.net — \"dump\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-85a74fdd9d",
+    "category": "paste-sites",
+    "name": "0bin.net — \"credentials\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-0e6e831138",
+    "category": "paste-sites",
+    "name": "0bin.net — \"email\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-7746ccb970",
+    "category": "paste-sites",
+    "name": "0bin.net — \"database\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-85a838ceb1",
+    "category": "paste-sites",
+    "name": "0bin.net — \"combo\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-a5a100ddac",
+    "category": "paste-sites",
+    "name": "0bin.net — \"config\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-45deac64b2",
+    "category": "paste-sites",
+    "name": "0bin.net — \"token\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6becfa20be",
+    "category": "paste-sites",
+    "name": "0bin.net — \"breach\" + domínio",
+    "template": "site:0bin.net \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em 0bin.net combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "0bin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-c9d308b966",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em privatebin.net",
+    "template": "site:privatebin.net \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em privatebin.net que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "privatebin.net"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-ba3c19d4ae",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"password\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-061e8ce0da",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"leak\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-8447c01492",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"dump\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-19d787689a",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"credentials\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-859d48b590",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"email\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-2c011ac232",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"database\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-e00e5f378c",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"combo\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b5e47f9ee3",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"config\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-0af3dc6794",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"token\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-6fb3dc9a44",
+    "category": "paste-sites",
+    "name": "privatebin.net — \"breach\" + domínio",
+    "template": "site:privatebin.net \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em privatebin.net combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "privatebin.net",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-3d9c0f7df0",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em paste.centos.org",
+    "template": "site:paste.centos.org \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em paste.centos.org que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "paste.centos.org"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-4271ea15c8",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"password\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-caaa529acb",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"leak\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-fd8f33b33a",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"dump\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-9c682def00",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"credentials\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b95a63cb1a",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"email\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-dd9c577a01",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"database\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-313409d3f1",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"combo\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-902de78180",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"config\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-f480614068",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"token\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-4078cfee14",
+    "category": "paste-sites",
+    "name": "paste.centos.org — \"breach\" + domínio",
+    "template": "site:paste.centos.org \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em paste.centos.org combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "paste.centos.org",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-eb3afdcb59",
+    "category": "paste-sites",
+    "name": "Menções ao domínio em termbin.com",
+    "template": "site:termbin.com \"{DOMAIN}\"",
+    "description": "Localizar conteúdo em termbin.com que mencione o domínio-alvo.",
+    "severity": "MEDIUM",
+    "tags": [
+      "paste",
+      "termbin.com"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-513c1aede8",
+    "category": "paste-sites",
+    "name": "termbin.com — \"password\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"password\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"password\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b1c6cf1adc",
+    "category": "paste-sites",
+    "name": "termbin.com — \"leak\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"leak\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"leak\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-f0b99f158a",
+    "category": "paste-sites",
+    "name": "termbin.com — \"dump\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"dump\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"dump\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-af142ee0d8",
+    "category": "paste-sites",
+    "name": "termbin.com — \"credentials\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"credentials\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-0dae3a46ba",
+    "category": "paste-sites",
+    "name": "termbin.com — \"email\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"email\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"email\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-8964834951",
+    "category": "paste-sites",
+    "name": "termbin.com — \"database\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"database\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-7aa5e2c62f",
+    "category": "paste-sites",
+    "name": "termbin.com — \"combo\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"combo\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"combo\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-0f149b5f99",
+    "category": "paste-sites",
+    "name": "termbin.com — \"config\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"config\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"config\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-b282aa8c4f",
+    "category": "paste-sites",
+    "name": "termbin.com — \"token\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"token\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"token\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "PAST-3da4417cdf",
+    "category": "paste-sites",
+    "name": "termbin.com — \"breach\" + domínio",
+    "template": "site:termbin.com \"{DOMAIN}\" \"breach\"",
+    "description": "Localizar conteúdo em termbin.com combinando o domínio-alvo com \"breach\".",
+    "severity": "HIGH",
+    "tags": [
+      "paste",
+      "termbin.com",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

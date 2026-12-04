@@ -1,0 +1,2288 @@
+[
+  {
+    "id": "CONF-f5c7ecdcd1",
+    "category": "configuration",
+    "name": "Configuração .env indexada",
+    "template": "site:{DOMAIN} filetype:env",
+    "description": "Localizar arquivos de configuração .env indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-69b2bbf80e",
+    "category": "configuration",
+    "name": ".env — \"database\"",
+    "template": "site:{DOMAIN} filetype:env \"database\"",
+    "description": "Localizar arquivos .env indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-de0c56494d",
+    "category": "configuration",
+    "name": ".env — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:env \"db_password\"",
+    "description": "Localizar arquivos .env indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e13040b352",
+    "category": "configuration",
+    "name": ".env — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:env \"smtp\"",
+    "description": "Localizar arquivos .env indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-b768a2d003",
+    "category": "configuration",
+    "name": ".env — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:env \"aws_secret\"",
+    "description": "Localizar arquivos .env indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-59a34cb6b7",
+    "category": "configuration",
+    "name": ".env — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:env \"aws_access_key\"",
+    "description": "Localizar arquivos .env indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-4eb005a86a",
+    "category": "configuration",
+    "name": ".env — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:env \"secret_key\"",
+    "description": "Localizar arquivos .env indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e299ff2d62",
+    "category": "configuration",
+    "name": ".env — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:env \"api_key\"",
+    "description": "Localizar arquivos .env indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-25e74d01ef",
+    "category": "configuration",
+    "name": ".env — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:env \"app_secret\"",
+    "description": "Localizar arquivos .env indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-5e2d587601",
+    "category": "configuration",
+    "name": ".env — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:env \"docker-compose\"",
+    "description": "Localizar arquivos .env indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-9162f098bb",
+    "category": "configuration",
+    "name": ".env — \"environment\"",
+    "template": "site:{DOMAIN} filetype:env \"environment\"",
+    "description": "Localizar arquivos .env indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e3ce12b463",
+    "category": "configuration",
+    "name": ".env — \"settings\"",
+    "template": "site:{DOMAIN} filetype:env \"settings\"",
+    "description": "Localizar arquivos .env indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-ff8f6f6de7",
+    "category": "configuration",
+    "name": ".env — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:env \"credentials\"",
+    "description": "Localizar arquivos .env indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-a2da8edd47",
+    "category": "configuration",
+    "name": ".env — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:env \"connection string\"",
+    "description": "Localizar arquivos .env indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-12a190f0da",
+    "category": "configuration",
+    "name": ".env — \"private key\"",
+    "template": "site:{DOMAIN} filetype:env \"private key\"",
+    "description": "Localizar arquivos .env indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "env",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-63c9e71c07",
+    "category": "configuration",
+    "name": "Configuração .yml indexada",
+    "template": "site:{DOMAIN} filetype:yml",
+    "description": "Localizar arquivos de configuração .yml indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-afc06299ab",
+    "category": "configuration",
+    "name": ".yml — \"database\"",
+    "template": "site:{DOMAIN} filetype:yml \"database\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-a3830f217c",
+    "category": "configuration",
+    "name": ".yml — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:yml \"db_password\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-db6899342e",
+    "category": "configuration",
+    "name": ".yml — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:yml \"smtp\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-fdc2cd08e7",
+    "category": "configuration",
+    "name": ".yml — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:yml \"aws_secret\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-770f1c8e2e",
+    "category": "configuration",
+    "name": ".yml — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:yml \"aws_access_key\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-c794f2dbd2",
+    "category": "configuration",
+    "name": ".yml — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:yml \"secret_key\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-05ddf3081e",
+    "category": "configuration",
+    "name": ".yml — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:yml \"api_key\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-9db5df470e",
+    "category": "configuration",
+    "name": ".yml — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:yml \"app_secret\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-1d133201bc",
+    "category": "configuration",
+    "name": ".yml — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:yml \"docker-compose\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-62f8975c14",
+    "category": "configuration",
+    "name": ".yml — \"environment\"",
+    "template": "site:{DOMAIN} filetype:yml \"environment\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-39d9b5ecdc",
+    "category": "configuration",
+    "name": ".yml — \"settings\"",
+    "template": "site:{DOMAIN} filetype:yml \"settings\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-a837db2969",
+    "category": "configuration",
+    "name": ".yml — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:yml \"credentials\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-6b464df352",
+    "category": "configuration",
+    "name": ".yml — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:yml \"connection string\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-971df13402",
+    "category": "configuration",
+    "name": ".yml — \"private key\"",
+    "template": "site:{DOMAIN} filetype:yml \"private key\"",
+    "description": "Localizar arquivos .yml indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-7598261f7f",
+    "category": "configuration",
+    "name": "Configuração .yaml indexada",
+    "template": "site:{DOMAIN} filetype:yaml",
+    "description": "Localizar arquivos de configuração .yaml indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-35da6edc68",
+    "category": "configuration",
+    "name": ".yaml — \"database\"",
+    "template": "site:{DOMAIN} filetype:yaml \"database\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-327cd052db",
+    "category": "configuration",
+    "name": ".yaml — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:yaml \"db_password\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-4f7d6b4039",
+    "category": "configuration",
+    "name": ".yaml — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:yaml \"smtp\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-db4eb19ae3",
+    "category": "configuration",
+    "name": ".yaml — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:yaml \"aws_secret\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-16f4ff14f3",
+    "category": "configuration",
+    "name": ".yaml — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:yaml \"aws_access_key\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-c64ae49eb4",
+    "category": "configuration",
+    "name": ".yaml — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:yaml \"secret_key\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-4893723df1",
+    "category": "configuration",
+    "name": ".yaml — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:yaml \"api_key\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-8881c4b766",
+    "category": "configuration",
+    "name": ".yaml — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:yaml \"app_secret\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-461827bcca",
+    "category": "configuration",
+    "name": ".yaml — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:yaml \"docker-compose\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-5a5ab39496",
+    "category": "configuration",
+    "name": ".yaml — \"environment\"",
+    "template": "site:{DOMAIN} filetype:yaml \"environment\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e78a2fe0ed",
+    "category": "configuration",
+    "name": ".yaml — \"settings\"",
+    "template": "site:{DOMAIN} filetype:yaml \"settings\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-60f4a37613",
+    "category": "configuration",
+    "name": ".yaml — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:yaml \"credentials\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-71c040f6b8",
+    "category": "configuration",
+    "name": ".yaml — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:yaml \"connection string\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-bbc3c9835a",
+    "category": "configuration",
+    "name": ".yaml — \"private key\"",
+    "template": "site:{DOMAIN} filetype:yaml \"private key\"",
+    "description": "Localizar arquivos .yaml indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "yaml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e4ab98e182",
+    "category": "configuration",
+    "name": "Configuração .conf indexada",
+    "template": "site:{DOMAIN} filetype:conf",
+    "description": "Localizar arquivos de configuração .conf indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-c3d05da2ec",
+    "category": "configuration",
+    "name": ".conf — \"database\"",
+    "template": "site:{DOMAIN} filetype:conf \"database\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-7ca0da9988",
+    "category": "configuration",
+    "name": ".conf — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:conf \"db_password\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e5b2201fe2",
+    "category": "configuration",
+    "name": ".conf — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:conf \"smtp\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-71c3048233",
+    "category": "configuration",
+    "name": ".conf — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:conf \"aws_secret\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-5e4d5d2552",
+    "category": "configuration",
+    "name": ".conf — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:conf \"aws_access_key\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-7faa393bb1",
+    "category": "configuration",
+    "name": ".conf — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:conf \"secret_key\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-b33d0099fb",
+    "category": "configuration",
+    "name": ".conf — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:conf \"api_key\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-652a59e05c",
+    "category": "configuration",
+    "name": ".conf — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:conf \"app_secret\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-3cf700bbcd",
+    "category": "configuration",
+    "name": ".conf — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:conf \"docker-compose\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-d64148b139",
+    "category": "configuration",
+    "name": ".conf — \"environment\"",
+    "template": "site:{DOMAIN} filetype:conf \"environment\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-a38b2f0a28",
+    "category": "configuration",
+    "name": ".conf — \"settings\"",
+    "template": "site:{DOMAIN} filetype:conf \"settings\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-821da5300a",
+    "category": "configuration",
+    "name": ".conf — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:conf \"credentials\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-8d1eca133f",
+    "category": "configuration",
+    "name": ".conf — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:conf \"connection string\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-1a8db6511a",
+    "category": "configuration",
+    "name": ".conf — \"private key\"",
+    "template": "site:{DOMAIN} filetype:conf \"private key\"",
+    "description": "Localizar arquivos .conf indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "conf",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-8e2d2b159b",
+    "category": "configuration",
+    "name": "Configuração .cfg indexada",
+    "template": "site:{DOMAIN} filetype:cfg",
+    "description": "Localizar arquivos de configuração .cfg indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-5f8cf7e7fe",
+    "category": "configuration",
+    "name": ".cfg — \"database\"",
+    "template": "site:{DOMAIN} filetype:cfg \"database\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-01c3c02eaa",
+    "category": "configuration",
+    "name": ".cfg — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:cfg \"db_password\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-83eb9b3138",
+    "category": "configuration",
+    "name": ".cfg — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:cfg \"smtp\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-61ebcd07d7",
+    "category": "configuration",
+    "name": ".cfg — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:cfg \"aws_secret\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-8c7f22b859",
+    "category": "configuration",
+    "name": ".cfg — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:cfg \"aws_access_key\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-a00096eab3",
+    "category": "configuration",
+    "name": ".cfg — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:cfg \"secret_key\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-de836298bc",
+    "category": "configuration",
+    "name": ".cfg — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:cfg \"api_key\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-6d4e952d0a",
+    "category": "configuration",
+    "name": ".cfg — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:cfg \"app_secret\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-2b593ea3ca",
+    "category": "configuration",
+    "name": ".cfg — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:cfg \"docker-compose\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-236d4237a6",
+    "category": "configuration",
+    "name": ".cfg — \"environment\"",
+    "template": "site:{DOMAIN} filetype:cfg \"environment\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-534ee3816f",
+    "category": "configuration",
+    "name": ".cfg — \"settings\"",
+    "template": "site:{DOMAIN} filetype:cfg \"settings\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-d9093d5481",
+    "category": "configuration",
+    "name": ".cfg — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:cfg \"credentials\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-16c24242ee",
+    "category": "configuration",
+    "name": ".cfg — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:cfg \"connection string\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-9f8b0ac8f2",
+    "category": "configuration",
+    "name": ".cfg — \"private key\"",
+    "template": "site:{DOMAIN} filetype:cfg \"private key\"",
+    "description": "Localizar arquivos .cfg indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "cfg",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-d4e09ade88",
+    "category": "configuration",
+    "name": "Configuração .ini indexada",
+    "template": "site:{DOMAIN} filetype:ini",
+    "description": "Localizar arquivos de configuração .ini indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-843b0ca16a",
+    "category": "configuration",
+    "name": ".ini — \"database\"",
+    "template": "site:{DOMAIN} filetype:ini \"database\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-45c0708f11",
+    "category": "configuration",
+    "name": ".ini — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:ini \"db_password\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-03f62a0f27",
+    "category": "configuration",
+    "name": ".ini — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:ini \"smtp\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-6e1085bd7b",
+    "category": "configuration",
+    "name": ".ini — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:ini \"aws_secret\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-20840fd5c9",
+    "category": "configuration",
+    "name": ".ini — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:ini \"aws_access_key\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-99a2769812",
+    "category": "configuration",
+    "name": ".ini — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:ini \"secret_key\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-9b4b97ec12",
+    "category": "configuration",
+    "name": ".ini — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:ini \"api_key\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-1341dac686",
+    "category": "configuration",
+    "name": ".ini — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:ini \"app_secret\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-42c49f6741",
+    "category": "configuration",
+    "name": ".ini — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:ini \"docker-compose\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-5ec2c21a6e",
+    "category": "configuration",
+    "name": ".ini — \"environment\"",
+    "template": "site:{DOMAIN} filetype:ini \"environment\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-bf9f4ec213",
+    "category": "configuration",
+    "name": ".ini — \"settings\"",
+    "template": "site:{DOMAIN} filetype:ini \"settings\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-3c4c11cd21",
+    "category": "configuration",
+    "name": ".ini — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:ini \"credentials\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e5a5844af2",
+    "category": "configuration",
+    "name": ".ini — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:ini \"connection string\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-c49471362a",
+    "category": "configuration",
+    "name": ".ini — \"private key\"",
+    "template": "site:{DOMAIN} filetype:ini \"private key\"",
+    "description": "Localizar arquivos .ini indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ini",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-ff0fe43b8f",
+    "category": "configuration",
+    "name": "Configuração .ovpn indexada",
+    "template": "site:{DOMAIN} filetype:ovpn",
+    "description": "Localizar arquivos de configuração .ovpn indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-37e2a52deb",
+    "category": "configuration",
+    "name": ".ovpn — \"database\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"database\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-83a31d94e8",
+    "category": "configuration",
+    "name": ".ovpn — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"db_password\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e45a649054",
+    "category": "configuration",
+    "name": ".ovpn — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"smtp\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-efcacdedfe",
+    "category": "configuration",
+    "name": ".ovpn — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"aws_secret\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-0627271579",
+    "category": "configuration",
+    "name": ".ovpn — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"aws_access_key\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-718170d4ca",
+    "category": "configuration",
+    "name": ".ovpn — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"secret_key\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-d53b93ed46",
+    "category": "configuration",
+    "name": ".ovpn — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"api_key\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-85022d566e",
+    "category": "configuration",
+    "name": ".ovpn — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"app_secret\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-a3d8a35d17",
+    "category": "configuration",
+    "name": ".ovpn — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"docker-compose\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-0e399f8ccf",
+    "category": "configuration",
+    "name": ".ovpn — \"environment\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"environment\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-0aae9e6de9",
+    "category": "configuration",
+    "name": ".ovpn — \"settings\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"settings\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-0e82647c61",
+    "category": "configuration",
+    "name": ".ovpn — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"credentials\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-e1631b0a74",
+    "category": "configuration",
+    "name": ".ovpn — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"connection string\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-c6967a1eb9",
+    "category": "configuration",
+    "name": ".ovpn — \"private key\"",
+    "template": "site:{DOMAIN} filetype:ovpn \"private key\"",
+    "description": "Localizar arquivos .ovpn indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "ovpn",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-fb393d6a5e",
+    "category": "configuration",
+    "name": "Configuração .json indexada",
+    "template": "site:{DOMAIN} filetype:json",
+    "description": "Localizar arquivos de configuração .json indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-ffc2d68a97",
+    "category": "configuration",
+    "name": ".json — \"database\"",
+    "template": "site:{DOMAIN} filetype:json \"database\"",
+    "description": "Localizar arquivos .json indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-5258635149",
+    "category": "configuration",
+    "name": ".json — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:json \"db_password\"",
+    "description": "Localizar arquivos .json indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-83e274818c",
+    "category": "configuration",
+    "name": ".json — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:json \"smtp\"",
+    "description": "Localizar arquivos .json indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-4dd03cf31d",
+    "category": "configuration",
+    "name": ".json — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:json \"aws_secret\"",
+    "description": "Localizar arquivos .json indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-8b5ed631ac",
+    "category": "configuration",
+    "name": ".json — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:json \"aws_access_key\"",
+    "description": "Localizar arquivos .json indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-f866bcfc3e",
+    "category": "configuration",
+    "name": ".json — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:json \"secret_key\"",
+    "description": "Localizar arquivos .json indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-bdb56b1d9e",
+    "category": "configuration",
+    "name": ".json — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:json \"api_key\"",
+    "description": "Localizar arquivos .json indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-fee5b8f0b2",
+    "category": "configuration",
+    "name": ".json — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:json \"app_secret\"",
+    "description": "Localizar arquivos .json indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-444dfdda5a",
+    "category": "configuration",
+    "name": ".json — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:json \"docker-compose\"",
+    "description": "Localizar arquivos .json indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-d7301436da",
+    "category": "configuration",
+    "name": ".json — \"environment\"",
+    "template": "site:{DOMAIN} filetype:json \"environment\"",
+    "description": "Localizar arquivos .json indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-6dc2078964",
+    "category": "configuration",
+    "name": ".json — \"settings\"",
+    "template": "site:{DOMAIN} filetype:json \"settings\"",
+    "description": "Localizar arquivos .json indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-19e4debcf0",
+    "category": "configuration",
+    "name": ".json — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:json \"credentials\"",
+    "description": "Localizar arquivos .json indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-7c57b45c3e",
+    "category": "configuration",
+    "name": ".json — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:json \"connection string\"",
+    "description": "Localizar arquivos .json indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-25d99191ea",
+    "category": "configuration",
+    "name": ".json — \"private key\"",
+    "template": "site:{DOMAIN} filetype:json \"private key\"",
+    "description": "Localizar arquivos .json indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "json",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-49e226fccd",
+    "category": "configuration",
+    "name": "Configuração .toml indexada",
+    "template": "site:{DOMAIN} filetype:toml",
+    "description": "Localizar arquivos de configuração .toml indexados publicamente.",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-a3967f1f9d",
+    "category": "configuration",
+    "name": ".toml — \"database\"",
+    "template": "site:{DOMAIN} filetype:toml \"database\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"database\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-781d4c0cc3",
+    "category": "configuration",
+    "name": ".toml — \"db_password\"",
+    "template": "site:{DOMAIN} filetype:toml \"db_password\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"db_password\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-bc62c4abd0",
+    "category": "configuration",
+    "name": ".toml — \"smtp\"",
+    "template": "site:{DOMAIN} filetype:toml \"smtp\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"smtp\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-d9906f242a",
+    "category": "configuration",
+    "name": ".toml — \"aws_secret\"",
+    "template": "site:{DOMAIN} filetype:toml \"aws_secret\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"aws_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-4eb486233b",
+    "category": "configuration",
+    "name": ".toml — \"aws_access_key\"",
+    "template": "site:{DOMAIN} filetype:toml \"aws_access_key\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"aws_access_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-1f259a944a",
+    "category": "configuration",
+    "name": ".toml — \"secret_key\"",
+    "template": "site:{DOMAIN} filetype:toml \"secret_key\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"secret_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-57a56154df",
+    "category": "configuration",
+    "name": ".toml — \"api_key\"",
+    "template": "site:{DOMAIN} filetype:toml \"api_key\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"api_key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-53a590c09b",
+    "category": "configuration",
+    "name": ".toml — \"app_secret\"",
+    "template": "site:{DOMAIN} filetype:toml \"app_secret\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"app_secret\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-633a3102f8",
+    "category": "configuration",
+    "name": ".toml — \"docker-compose\"",
+    "template": "site:{DOMAIN} filetype:toml \"docker-compose\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"docker-compose\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-0a1d8ac4b5",
+    "category": "configuration",
+    "name": ".toml — \"environment\"",
+    "template": "site:{DOMAIN} filetype:toml \"environment\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"environment\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-1f60ecb7d7",
+    "category": "configuration",
+    "name": ".toml — \"settings\"",
+    "template": "site:{DOMAIN} filetype:toml \"settings\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"settings\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-ebb4c89c0f",
+    "category": "configuration",
+    "name": ".toml — \"credentials\"",
+    "template": "site:{DOMAIN} filetype:toml \"credentials\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"credentials\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-308bca411e",
+    "category": "configuration",
+    "name": ".toml — \"connection string\"",
+    "template": "site:{DOMAIN} filetype:toml \"connection string\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"connection string\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "CONF-f821aa637f",
+    "category": "configuration",
+    "name": ".toml — \"private key\"",
+    "template": "site:{DOMAIN} filetype:toml \"private key\"",
+    "description": "Localizar arquivos .toml indexados mencionando \"private key\".",
+    "severity": "HIGH",
+    "tags": [
+      "configuration",
+      "toml",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

@@ -1,0 +1,1416 @@
+[
+  {
+    "name": "nginx",
+    "category": "web_server",
+    "weight": 70,
+    "header": {
+      "server": "nginx"
+    }
+  },
+  {
+    "name": "Apache",
+    "category": "web_server",
+    "weight": 70,
+    "header": {
+      "server": "apache"
+    }
+  },
+  {
+    "name": "Microsoft IIS",
+    "category": "web_server",
+    "weight": 70,
+    "header": {
+      "server": "microsoft-iis"
+    }
+  },
+  {
+    "name": "LiteSpeed",
+    "category": "web_server",
+    "weight": 65,
+    "header": {
+      "server": "litespeed"
+    }
+  },
+  {
+    "name": "Caddy",
+    "category": "web_server",
+    "weight": 65,
+    "header": {
+      "server": "caddy"
+    }
+  },
+  {
+    "name": "OpenResty",
+    "category": "web_server",
+    "weight": 65,
+    "header": {
+      "server": "openresty"
+    }
+  },
+  {
+    "name": "Apache Tomcat",
+    "category": "web_server",
+    "weight": 60,
+    "header": {
+      "server": "tomcat",
+      "set-cookie": "jsessionid"
+    }
+  },
+  {
+    "name": "Gunicorn",
+    "category": "web_server",
+    "weight": 55,
+    "header": {
+      "server": "gunicorn"
+    }
+  },
+  {
+    "name": "uWSGI",
+    "category": "web_server",
+    "weight": 50,
+    "header": {
+      "server": "uwsgi"
+    }
+  },
+  {
+    "name": "Jetty",
+    "category": "web_server",
+    "weight": 55,
+    "header": {
+      "server": "jetty"
+    }
+  },
+  {
+    "name": "Puma",
+    "category": "web_server",
+    "weight": 55,
+    "header": {
+      "server": "puma"
+    }
+  },
+  {
+    "name": "Kestrel",
+    "category": "web_server",
+    "weight": 50,
+    "header": {
+      "server": "kestrel"
+    }
+  },
+  {
+    "name": "Cloudflare",
+    "category": "cdn_proxy",
+    "weight": 60,
+    "header": {
+      "server": "cloudflare",
+      "cf-ray": "*",
+      "cf-cache-status": "*"
+    }
+  },
+  {
+    "name": "Fastly",
+    "category": "cdn_proxy",
+    "weight": 55,
+    "header": {
+      "x-served-by": "fastly",
+      "via": "fastly"
+    }
+  },
+  {
+    "name": "Akamai",
+    "category": "cdn_proxy",
+    "weight": 55,
+    "header": {
+      "x-akamai-transformed": "*",
+      "server": "akamaighost"
+    }
+  },
+  {
+    "name": "Amazon CloudFront",
+    "category": "cdn_proxy",
+    "weight": 55,
+    "header": {
+      "via": "cloudfront",
+      "x-amz-cf-id": "*"
+    }
+  },
+  {
+    "name": "Vercel",
+    "category": "cdn_proxy",
+    "weight": 60,
+    "header": {
+      "x-vercel-id": "*",
+      "server": "vercel"
+    }
+  },
+  {
+    "name": "Netlify",
+    "category": "cdn_proxy",
+    "weight": 60,
+    "header": {
+      "server": "netlify",
+      "x-nf-request-id": "*"
+    }
+  },
+  {
+    "name": "KeyCDN",
+    "category": "cdn_proxy",
+    "weight": 50,
+    "header": {
+      "server": "keycdn"
+    }
+  },
+  {
+    "name": "StackPath",
+    "category": "cdn_proxy",
+    "weight": 50,
+    "header": {
+      "server": "stackpath"
+    }
+  },
+  {
+    "name": "BunnyCDN",
+    "category": "cdn_proxy",
+    "weight": 50,
+    "header": {
+      "server": "bunnycdn"
+    }
+  },
+  {
+    "name": "Sucuri Firewall",
+    "category": "cdn_proxy",
+    "weight": 55,
+    "header": {
+      "server": "sucuri/cloudproxy",
+      "x-sucuri-id": "*"
+    }
+  },
+  {
+    "name": "Imperva Incapsula",
+    "category": "cdn_proxy",
+    "weight": 55,
+    "header": {
+      "x-iinfo": "*",
+      "x-cdn": "incapsula"
+    }
+  },
+  {
+    "name": "Azure Front Door / CDN",
+    "category": "cdn_proxy",
+    "weight": 50,
+    "header": {
+      "x-azure-ref": "*",
+      "server": "azure"
+    }
+  },
+  {
+    "name": "Google Cloud CDN",
+    "category": "cdn_proxy",
+    "weight": 45,
+    "header": {
+      "server": "gws",
+      "via": "google"
+    }
+  },
+  {
+    "name": "CacheFly",
+    "category": "cdn_proxy",
+    "weight": 45,
+    "header": {
+      "server": "cachefly"
+    }
+  },
+  {
+    "name": "WordPress",
+    "category": "cms",
+    "weight": 75,
+    "html": [
+      "wp-content",
+      "wp-includes"
+    ],
+    "meta_generator": "wordpress"
+  },
+  {
+    "name": "Drupal",
+    "category": "cms",
+    "weight": 70,
+    "html": [
+      "/sites/default/files",
+      "drupal.settings"
+    ],
+    "meta_generator": "drupal"
+  },
+  {
+    "name": "Joomla",
+    "category": "cms",
+    "weight": 70,
+    "html": [
+      "/components/com_",
+      "joomla"
+    ],
+    "meta_generator": "joomla"
+  },
+  {
+    "name": "Ghost",
+    "category": "cms",
+    "weight": 65,
+    "header": {
+      "x-ghost-cache-status": "*"
+    },
+    "meta_generator": "ghost"
+  },
+  {
+    "name": "TYPO3",
+    "category": "cms",
+    "weight": 65,
+    "html": [
+      "typo3conf",
+      "typo3temp"
+    ]
+  },
+  {
+    "name": "Squarespace",
+    "category": "cms",
+    "weight": 70,
+    "html": [
+      "squarespace.com",
+      "static1.squarespace.com"
+    ]
+  },
+  {
+    "name": "Wix",
+    "category": "cms",
+    "weight": 70,
+    "html": [
+      "wix.com",
+      "wixstatic.com",
+      "_wixCIDX"
+    ]
+  },
+  {
+    "name": "Webflow",
+    "category": "cms",
+    "weight": 70,
+    "html": [
+      "webflow.com",
+      "assets.website-files.com"
+    ]
+  },
+  {
+    "name": "Contentful (headless)",
+    "category": "cms",
+    "weight": 45,
+    "html": [
+      "cdn.contentful.com",
+      "images.ctfassets.net"
+    ]
+  },
+  {
+    "name": "Sanity.io (headless)",
+    "category": "cms",
+    "weight": 45,
+    "html": [
+      "cdn.sanity.io"
+    ]
+  },
+  {
+    "name": "Strapi (headless)",
+    "category": "cms",
+    "weight": 45,
+    "html": [
+      "/uploads/",
+      "strapi"
+    ]
+  },
+  {
+    "name": "Concrete CMS",
+    "category": "cms",
+    "weight": 55,
+    "html": [
+      "ccm-",
+      "concrete5"
+    ],
+    "meta_generator": "concretecms"
+  },
+  {
+    "name": "Umbraco",
+    "category": "cms",
+    "weight": 55,
+    "header": {
+      "x-umbraco-version": "*"
+    }
+  },
+  {
+    "name": "Sitecore",
+    "category": "cms",
+    "weight": 55,
+    "header": {
+      "set-cookie": "sc_analytics"
+    }
+  },
+  {
+    "name": "Craft CMS",
+    "category": "cms",
+    "weight": 55,
+    "header": {
+      "set-cookie": "craftsessionid"
+    }
+  },
+  {
+    "name": "OctoberCMS",
+    "category": "cms",
+    "weight": 50,
+    "html": [
+      "/modules/system/assets"
+    ]
+  },
+  {
+    "name": "SilverStripe",
+    "category": "cms",
+    "weight": 50,
+    "header": {
+      "x-generator": "silverstripe"
+    }
+  },
+  {
+    "name": "HubSpot CMS",
+    "category": "cms",
+    "weight": 55,
+    "html": [
+      "hs-scripts.com",
+      "hsforms.net"
+    ]
+  },
+  {
+    "name": "Shopify",
+    "category": "ecommerce",
+    "weight": 75,
+    "header": {
+      "x-shopid": "*"
+    },
+    "html": [
+      "cdn.shopify.com",
+      "shopify"
+    ]
+  },
+  {
+    "name": "WooCommerce",
+    "category": "ecommerce",
+    "weight": 65,
+    "html": [
+      "woocommerce",
+      "wc-ajax"
+    ]
+  },
+  {
+    "name": "Magento",
+    "category": "ecommerce",
+    "weight": 65,
+    "html": [
+      "mage/cookies",
+      "magento"
+    ]
+  },
+  {
+    "name": "BigCommerce",
+    "category": "ecommerce",
+    "weight": 60,
+    "html": [
+      "bigcommerce.com",
+      "cdn11.bigcommerce.com"
+    ]
+  },
+  {
+    "name": "PrestaShop",
+    "category": "ecommerce",
+    "weight": 60,
+    "html": [
+      "prestashop"
+    ],
+    "meta_generator": "prestashop"
+  },
+  {
+    "name": "OpenCart",
+    "category": "ecommerce",
+    "weight": 55,
+    "html": [
+      "route=product",
+      "catalog/view/theme"
+    ]
+  },
+  {
+    "name": "Salesforce Commerce Cloud",
+    "category": "ecommerce",
+    "weight": 50,
+    "html": [
+      "demandware",
+      "dwstatic"
+    ]
+  },
+  {
+    "name": "Wix Stores",
+    "category": "ecommerce",
+    "weight": 45,
+    "html": [
+      "wixapps.net/storefront"
+    ]
+  },
+  {
+    "name": "Next.js",
+    "category": "framework",
+    "weight": 70,
+    "html": [
+      "__next",
+      "_next/static"
+    ]
+  },
+  {
+    "name": "Nuxt.js",
+    "category": "framework",
+    "weight": 70,
+    "html": [
+      "__nuxt",
+      "_nuxt/"
+    ]
+  },
+  {
+    "name": "SvelteKit",
+    "category": "framework",
+    "weight": 60,
+    "html": [
+      "__sveltekit",
+      "/_app/immutable/"
+    ]
+  },
+  {
+    "name": "Remix",
+    "category": "framework",
+    "weight": 60,
+    "html": [
+      "__remixContext",
+      "/build/_shared"
+    ]
+  },
+  {
+    "name": "Gatsby",
+    "category": "framework",
+    "weight": 65,
+    "html": [
+      "___gatsby",
+      "/page-data/"
+    ]
+  },
+  {
+    "name": "Astro",
+    "category": "framework",
+    "weight": 55,
+    "html": [
+      "astro-island",
+      "/_astro/"
+    ]
+  },
+  {
+    "name": "Laravel",
+    "category": "framework",
+    "weight": 65,
+    "header": {
+      "set-cookie": "laravel_session"
+    },
+    "html": [
+      "csrf-token"
+    ]
+  },
+  {
+    "name": "Django",
+    "category": "framework",
+    "weight": 50,
+    "header": {
+      "set-cookie": "csrftoken",
+      "x-frame-options": "*"
+    }
+  },
+  {
+    "name": "Ruby on Rails",
+    "category": "framework",
+    "weight": 55,
+    "header": {
+      "x-powered-by": "phusion passenger",
+      "set-cookie": "_session_id"
+    }
+  },
+  {
+    "name": "Express",
+    "category": "framework",
+    "weight": 60,
+    "header": {
+      "x-powered-by": "express"
+    }
+  },
+  {
+    "name": "ASP.NET",
+    "category": "framework",
+    "weight": 60,
+    "header": {
+      "x-powered-by": "asp.net",
+      "x-aspnet-version": "*"
+    }
+  },
+  {
+    "name": "ASP.NET Core",
+    "category": "framework",
+    "weight": 55,
+    "header": {
+      "x-powered-by": "asp.net core"
+    }
+  },
+  {
+    "name": "Spring Boot",
+    "category": "framework",
+    "weight": 50,
+    "header": {
+      "x-application-context": "*"
+    }
+  },
+  {
+    "name": "Flask",
+    "category": "framework",
+    "weight": 45,
+    "header": {
+      "server": "werkzeug"
+    }
+  },
+  {
+    "name": "FastAPI / Starlette",
+    "category": "framework",
+    "weight": 45,
+    "header": {
+      "server": "uvicorn"
+    }
+  },
+  {
+    "name": "Symfony",
+    "category": "framework",
+    "weight": 55,
+    "header": {
+      "set-cookie": "symfony"
+    }
+  },
+  {
+    "name": "CodeIgniter",
+    "category": "framework",
+    "weight": 50,
+    "header": {
+      "set-cookie": "ci_session"
+    }
+  },
+  {
+    "name": "CakePHP",
+    "category": "framework",
+    "weight": 50,
+    "header": {
+      "set-cookie": "cakephp"
+    }
+  },
+  {
+    "name": "Phoenix (Elixir)",
+    "category": "framework",
+    "weight": 45,
+    "header": {
+      "set-cookie": "_phoenix"
+    }
+  },
+  {
+    "name": "Meteor",
+    "category": "framework",
+    "weight": 50,
+    "html": [
+      "__meteor_runtime_config__"
+    ]
+  },
+  {
+    "name": "React",
+    "category": "javascript",
+    "weight": 45,
+    "html": [
+      "data-reactroot",
+      "react-dom"
+    ]
+  },
+  {
+    "name": "Vue.js",
+    "category": "javascript",
+    "weight": 45,
+    "html": [
+      "data-v-app",
+      "__vue__",
+      "vue.js",
+      "vue.min.js"
+    ]
+  },
+  {
+    "name": "Angular",
+    "category": "javascript",
+    "weight": 55,
+    "html": [
+      "ng-version",
+      "ng-app"
+    ]
+  },
+  {
+    "name": "Svelte",
+    "category": "javascript",
+    "weight": 40,
+    "html": [
+      "svelte-"
+    ]
+  },
+  {
+    "name": "jQuery",
+    "category": "javascript",
+    "weight": 35,
+    "html": [
+      "jquery.js",
+      "jquery.min.js"
+    ]
+  },
+  {
+    "name": "Alpine.js",
+    "category": "javascript",
+    "weight": 40,
+    "html": [
+      "x-data=",
+      "alpinejs"
+    ]
+  },
+  {
+    "name": "htmx",
+    "category": "javascript",
+    "weight": 40,
+    "html": [
+      "htmx.org",
+      "hx-get=",
+      "hx-post="
+    ]
+  },
+  {
+    "name": "Backbone.js",
+    "category": "javascript",
+    "weight": 35,
+    "html": [
+      "backbone.js",
+      "backbone.min.js"
+    ]
+  },
+  {
+    "name": "Ember.js",
+    "category": "javascript",
+    "weight": 45,
+    "html": [
+      "ember.js",
+      "data-ember-action"
+    ]
+  },
+  {
+    "name": "Lit",
+    "category": "javascript",
+    "weight": 35,
+    "html": [
+      "lit-element",
+      "lit-html"
+    ]
+  },
+  {
+    "name": "Preact",
+    "category": "javascript",
+    "weight": 35,
+    "html": [
+      "preact.min.js"
+    ]
+  },
+  {
+    "name": "Stimulus",
+    "category": "javascript",
+    "weight": 35,
+    "html": [
+      "data-controller=",
+      "stimulus.js"
+    ]
+  },
+  {
+    "name": "Knockout.js",
+    "category": "javascript",
+    "weight": 35,
+    "html": [
+      "knockout.js",
+      "data-bind="
+    ]
+  },
+  {
+    "name": "Google Analytics",
+    "category": "analytics",
+    "weight": 60,
+    "html": [
+      "www.google-analytics.com",
+      "gtag(",
+      "ga('create'"
+    ]
+  },
+  {
+    "name": "Google Tag Manager",
+    "category": "analytics",
+    "weight": 60,
+    "html": [
+      "googletagmanager.com/gtm.js"
+    ]
+  },
+  {
+    "name": "Meta Pixel",
+    "category": "analytics",
+    "weight": 55,
+    "html": [
+      "connect.facebook.net/en_US/fbevents.js"
+    ]
+  },
+  {
+    "name": "Hotjar",
+    "category": "analytics",
+    "weight": 55,
+    "html": [
+      "static.hotjar.com"
+    ]
+  },
+  {
+    "name": "Segment",
+    "category": "analytics",
+    "weight": 55,
+    "html": [
+      "cdn.segment.com/analytics.js"
+    ]
+  },
+  {
+    "name": "Mixpanel",
+    "category": "analytics",
+    "weight": 50,
+    "html": [
+      "cdn.mxpnl.com"
+    ]
+  },
+  {
+    "name": "Amplitude",
+    "category": "analytics",
+    "weight": 50,
+    "html": [
+      "cdn.amplitude.com"
+    ]
+  },
+  {
+    "name": "Plausible Analytics",
+    "category": "analytics",
+    "weight": 55,
+    "html": [
+      "plausible.io/js"
+    ]
+  },
+  {
+    "name": "Matomo",
+    "category": "analytics",
+    "weight": 55,
+    "html": [
+      "matomo.js",
+      "piwik.js"
+    ]
+  },
+  {
+    "name": "Microsoft Clarity",
+    "category": "analytics",
+    "weight": 50,
+    "html": [
+      "clarity.ms/tag"
+    ]
+  },
+  {
+    "name": "Crazy Egg",
+    "category": "analytics",
+    "weight": 45,
+    "html": [
+      "script.crazyegg.com"
+    ]
+  },
+  {
+    "name": "FullStory",
+    "category": "analytics",
+    "weight": 45,
+    "html": [
+      "fullstory.com/s/fs.js"
+    ]
+  },
+  {
+    "name": "Heap Analytics",
+    "category": "analytics",
+    "weight": 45,
+    "html": [
+      "cdn.heapanalytics.com"
+    ]
+  },
+  {
+    "name": "Tealium",
+    "category": "analytics",
+    "weight": 45,
+    "html": [
+      "tags.tiqcdn.com"
+    ]
+  },
+  {
+    "name": "Adobe Experience Platform Launch",
+    "category": "analytics",
+    "weight": 45,
+    "html": [
+      "assets.adobedtm.com"
+    ]
+  },
+  {
+    "name": "Cloudflare Bot Management",
+    "category": "security",
+    "weight": 60,
+    "header": {
+      "cf-mitigated": "*"
+    }
+  },
+  {
+    "name": "Cloudflare Turnstile",
+    "category": "security",
+    "weight": 55,
+    "html": [
+      "challenges.cloudflare.com/turnstile"
+    ]
+  },
+  {
+    "name": "reCAPTCHA",
+    "category": "security",
+    "weight": 50,
+    "html": [
+      "www.google.com/recaptcha",
+      "grecaptcha"
+    ]
+  },
+  {
+    "name": "hCaptcha",
+    "category": "security",
+    "weight": 50,
+    "html": [
+      "hcaptcha.com"
+    ]
+  },
+  {
+    "name": "Akamai Bot Manager",
+    "category": "security",
+    "weight": 50,
+    "html": [
+      "akam/",
+      "_abck"
+    ],
+    "cookie": [
+      "_abck",
+      "bm_sz"
+    ]
+  },
+  {
+    "name": "DataDome",
+    "category": "security",
+    "weight": 50,
+    "header": {
+      "x-datadome": "*"
+    },
+    "cookie": [
+      "datadome"
+    ]
+  },
+  {
+    "name": "PerimeterX / HUMAN Security",
+    "category": "security",
+    "weight": 50,
+    "cookie": [
+      "_px",
+      "_px2",
+      "_px3"
+    ]
+  },
+  {
+    "name": "Distil Networks / Imperva",
+    "category": "security",
+    "weight": 45,
+    "header": {
+      "x-distil-cs": "*"
+    }
+  },
+  {
+    "name": "Varnish",
+    "category": "cache",
+    "weight": 55,
+    "header": {
+      "via": "varnish",
+      "x-varnish": "*"
+    }
+  },
+  {
+    "name": "LiteSpeed Cache",
+    "category": "cache",
+    "weight": 45,
+    "header": {
+      "x-litespeed-cache": "*"
+    }
+  },
+  {
+    "name": "WP Super Cache / W3TC",
+    "category": "cache",
+    "weight": 40,
+    "html": [
+      "wp-super-cache",
+      "w3tc"
+    ]
+  },
+  {
+    "name": "PHP",
+    "category": "language",
+    "weight": 55,
+    "header": {
+      "x-powered-by": "php",
+      "set-cookie": "phpsessid"
+    }
+  },
+  {
+    "name": "Stripe",
+    "category": "payment",
+    "weight": 55,
+    "html": [
+      "js.stripe.com"
+    ]
+  },
+  {
+    "name": "PayPal Checkout",
+    "category": "payment",
+    "weight": 55,
+    "html": [
+      "www.paypal.com/sdk/js",
+      "paypalobjects.com"
+    ]
+  },
+  {
+    "name": "Square",
+    "category": "payment",
+    "weight": 50,
+    "html": [
+      "squareup.com/js",
+      "square.js"
+    ]
+  },
+  {
+    "name": "Braintree",
+    "category": "payment",
+    "weight": 50,
+    "html": [
+      "js.braintreegateway.com"
+    ]
+  },
+  {
+    "name": "Klarna",
+    "category": "payment",
+    "weight": 45,
+    "html": [
+      "x.klarnacdn.net"
+    ]
+  },
+  {
+    "name": "Adyen",
+    "category": "payment",
+    "weight": 45,
+    "html": [
+      "checkoutshopper-live.adyen.com"
+    ]
+  },
+  {
+    "name": "Razorpay",
+    "category": "payment",
+    "weight": 45,
+    "html": [
+      "checkout.razorpay.com"
+    ]
+  },
+  {
+    "name": "Mercado Pago",
+    "category": "payment",
+    "weight": 45,
+    "html": [
+      "secure.mlstatic.com/sdk"
+    ]
+  },
+  {
+    "name": "Intercom",
+    "category": "live_chat",
+    "weight": 50,
+    "html": [
+      "widget.intercom.io"
+    ]
+  },
+  {
+    "name": "Drift",
+    "category": "live_chat",
+    "weight": 50,
+    "html": [
+      "js.driftt.com"
+    ]
+  },
+  {
+    "name": "Zendesk Chat",
+    "category": "live_chat",
+    "weight": 50,
+    "html": [
+      "static.zdassets.com"
+    ]
+  },
+  {
+    "name": "Tawk.to",
+    "category": "live_chat",
+    "weight": 45,
+    "html": [
+      "embed.tawk.to"
+    ]
+  },
+  {
+    "name": "Crisp",
+    "category": "live_chat",
+    "weight": 45,
+    "html": [
+      "client.crisp.chat"
+    ]
+  },
+  {
+    "name": "LiveChat",
+    "category": "live_chat",
+    "weight": 45,
+    "html": [
+      "cdn.livechatinc.com"
+    ]
+  },
+  {
+    "name": "Freshchat",
+    "category": "live_chat",
+    "weight": 45,
+    "html": [
+      "wchat.freshchat.com"
+    ]
+  },
+  {
+    "name": "Help Scout Beacon",
+    "category": "live_chat",
+    "weight": 40,
+    "html": [
+      "beacon-v2.helpscout.net"
+    ]
+  },
+  {
+    "name": "Google Fonts",
+    "category": "fonts",
+    "weight": 30,
+    "html": [
+      "fonts.googleapis.com",
+      "fonts.gstatic.com"
+    ]
+  },
+  {
+    "name": "Adobe Fonts (Typekit)",
+    "category": "fonts",
+    "weight": 30,
+    "html": [
+      "use.typekit.net"
+    ]
+  },
+  {
+    "name": "Font Awesome",
+    "category": "fonts",
+    "weight": 25,
+    "html": [
+      "fontawesome",
+      "kit.fontawesome.com"
+    ]
+  },
+  {
+    "name": "Google Maps",
+    "category": "maps",
+    "weight": 35,
+    "html": [
+      "maps.googleapis.com/maps/api"
+    ]
+  },
+  {
+    "name": "Mapbox",
+    "category": "maps",
+    "weight": 35,
+    "html": [
+      "api.mapbox.com"
+    ]
+  },
+  {
+    "name": "Leaflet",
+    "category": "maps",
+    "weight": 30,
+    "html": [
+      "leaflet.js",
+      "leaflet.css"
+    ]
+  },
+  {
+    "name": "HERE Maps",
+    "category": "maps",
+    "weight": 30,
+    "html": [
+      "js.api.here.com"
+    ]
+  },
+  {
+    "name": "YouTube Embed",
+    "category": "video",
+    "weight": 30,
+    "html": [
+      "youtube.com/embed",
+      "youtube-nocookie.com"
+    ]
+  },
+  {
+    "name": "Vimeo",
+    "category": "video",
+    "weight": 30,
+    "html": [
+      "player.vimeo.com"
+    ]
+  },
+  {
+    "name": "Wistia",
+    "category": "video",
+    "weight": 35,
+    "html": [
+      "fast.wistia.com"
+    ]
+  },
+  {
+    "name": "JW Player",
+    "category": "video",
+    "weight": 35,
+    "html": [
+      "jwpcdn.com",
+      "jwplayer.js"
+    ]
+  },
+  {
+    "name": "Brightcove",
+    "category": "video",
+    "weight": 30,
+    "html": [
+      "players.brightcove.net"
+    ]
+  },
+  {
+    "name": "HubSpot",
+    "category": "marketing_automation",
+    "weight": 50,
+    "html": [
+      "js.hs-scripts.com",
+      "js.hsforms.net"
+    ]
+  },
+  {
+    "name": "Marketo",
+    "category": "marketing_automation",
+    "weight": 45,
+    "html": [
+      "munchkin.marketo.net"
+    ]
+  },
+  {
+    "name": "Mailchimp",
+    "category": "marketing_automation",
+    "weight": 40,
+    "html": [
+      "chimpstatic.com",
+      "list-manage.com"
+    ]
+  },
+  {
+    "name": "Klaviyo",
+    "category": "marketing_automation",
+    "weight": 40,
+    "html": [
+      "static.klaviyo.com"
+    ]
+  },
+  {
+    "name": "ActiveCampaign",
+    "category": "marketing_automation",
+    "weight": 40,
+    "html": [
+      "trackcmp.net"
+    ]
+  },
+  {
+    "name": "Salesforce Pardot",
+    "category": "marketing_automation",
+    "weight": 40,
+    "html": [
+      "pi.pardot.com"
+    ]
+  },
+  {
+    "name": "phpBB",
+    "category": "forum",
+    "weight": 55,
+    "html": [
+      "phpbb",
+      "viewtopic.php"
+    ]
+  },
+  {
+    "name": "vBulletin",
+    "category": "forum",
+    "weight": 55,
+    "html": [
+      "vbulletin",
+      "showthread.php"
+    ]
+  },
+  {
+    "name": "Discourse",
+    "category": "forum",
+    "weight": 55,
+    "html": [
+      "discourse-",
+      "/assets/discourse"
+    ]
+  },
+  {
+    "name": "XenForo",
+    "category": "forum",
+    "weight": 55,
+    "html": [
+      "xenforo",
+      "xf_session"
+    ]
+  },
+  {
+    "name": "Discord Widget",
+    "category": "forum",
+    "weight": 35,
+    "html": [
+      "discord.com/widget",
+      "discordapp.com/widget"
+    ]
+  },
+  {
+    "name": "Jekyll",
+    "category": "ssg",
+    "weight": 40,
+    "header": {
+      "x-generator": "jekyll"
+    }
+  },
+  {
+    "name": "Hugo",
+    "category": "ssg",
+    "weight": 40,
+    "meta_generator": "hugo"
+  },
+  {
+    "name": "Eleventy (11ty)",
+    "category": "ssg",
+    "weight": 35,
+    "meta_generator": "eleventy"
+  },
+  {
+    "name": "Docusaurus",
+    "category": "ssg",
+    "weight": 40,
+    "html": [
+      "docusaurus"
+    ]
+  },
+  {
+    "name": "Heroku",
+    "category": "hosting_paas",
+    "weight": 40,
+    "header": {
+      "via": "vegur"
+    }
+  },
+  {
+    "name": "Render",
+    "category": "hosting_paas",
+    "weight": 40,
+    "header": {
+      "x-render-origin-server": "*"
+    }
+  },
+  {
+    "name": "Railway",
+    "category": "hosting_paas",
+    "weight": 35,
+    "header": {
+      "server": "railway"
+    }
+  },
+  {
+    "name": "Fly.io",
+    "category": "hosting_paas",
+    "weight": 40,
+    "header": {
+      "server": "fly/",
+      "fly-request-id": "*"
+    }
+  },
+  {
+    "name": "DigitalOcean App Platform",
+    "category": "hosting_paas",
+    "weight": 35,
+    "header": {
+      "server": "digitalocean-app-platform"
+    }
+  },
+  {
+    "name": "AWS Amplify",
+    "category": "hosting_paas",
+    "weight": 35,
+    "html": [
+      "amplifyapp.com"
+    ]
+  },
+  {
+    "name": "Firebase Hosting",
+    "category": "hosting_paas",
+    "weight": 45,
+    "header": {
+      "server": "firebase hosting"
+    }
+  },
+  {
+    "name": "GitHub Pages",
+    "category": "hosting_paas",
+    "weight": 45,
+    "header": {
+      "server": "github.com",
+      "x-github-request-id": "*"
+    }
+  },
+  {
+    "name": "GitLab Pages",
+    "category": "hosting_paas",
+    "weight": 40,
+    "header": {
+      "server": "gitlab pages"
+    }
+  },
+  {
+    "name": "Surge.sh",
+    "category": "hosting_paas",
+    "weight": 35,
+    "header": {
+      "server": "surge"
+    }
+  }
+]

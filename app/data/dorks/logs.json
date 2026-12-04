@@ -1,0 +1,337 @@
+[
+  {
+    "id": "LOGS-423f9e1b96",
+    "category": "logs",
+    "name": "Arquivos .log indexados",
+    "template": "site:{DOMAIN} filetype:log",
+    "description": "Localizar arquivos de log indexados publicamente.",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-4b324fe5e1",
+    "category": "logs",
+    "name": ".log — \"error\"",
+    "template": "site:{DOMAIN} filetype:log \"error\"",
+    "description": "Localizar arquivos de log mencionando \"error\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-e643dcb46d",
+    "category": "logs",
+    "name": "URL de logs — \"error\"",
+    "template": "site:{DOMAIN} inurl:log \"error\"",
+    "description": "Localizar páginas/URLs de log mencionando \"error\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-e576bd0bfd",
+    "category": "logs",
+    "name": ".log — \"exception\"",
+    "template": "site:{DOMAIN} filetype:log \"exception\"",
+    "description": "Localizar arquivos de log mencionando \"exception\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-b236ec381e",
+    "category": "logs",
+    "name": "URL de logs — \"exception\"",
+    "template": "site:{DOMAIN} inurl:log \"exception\"",
+    "description": "Localizar páginas/URLs de log mencionando \"exception\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-973c3db4fe",
+    "category": "logs",
+    "name": ".log — \"stack trace\"",
+    "template": "site:{DOMAIN} filetype:log \"stack trace\"",
+    "description": "Localizar arquivos de log mencionando \"stack trace\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-c97dc122e6",
+    "category": "logs",
+    "name": "URL de logs — \"stack trace\"",
+    "template": "site:{DOMAIN} inurl:log \"stack trace\"",
+    "description": "Localizar páginas/URLs de log mencionando \"stack trace\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-83a85ff053",
+    "category": "logs",
+    "name": ".log — \"debug\"",
+    "template": "site:{DOMAIN} filetype:log \"debug\"",
+    "description": "Localizar arquivos de log mencionando \"debug\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-9c1792f668",
+    "category": "logs",
+    "name": "URL de logs — \"debug\"",
+    "template": "site:{DOMAIN} inurl:log \"debug\"",
+    "description": "Localizar páginas/URLs de log mencionando \"debug\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-ffcb8e0a2d",
+    "category": "logs",
+    "name": ".log — \"access log\"",
+    "template": "site:{DOMAIN} filetype:log \"access log\"",
+    "description": "Localizar arquivos de log mencionando \"access log\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-441b0ccd2b",
+    "category": "logs",
+    "name": "URL de logs — \"access log\"",
+    "template": "site:{DOMAIN} inurl:log \"access log\"",
+    "description": "Localizar páginas/URLs de log mencionando \"access log\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-7c9074a2f8",
+    "category": "logs",
+    "name": ".log — \"password\"",
+    "template": "site:{DOMAIN} filetype:log \"password\"",
+    "description": "Localizar arquivos de log mencionando \"password\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-bc0969574a",
+    "category": "logs",
+    "name": "URL de logs — \"password\"",
+    "template": "site:{DOMAIN} inurl:log \"password\"",
+    "description": "Localizar páginas/URLs de log mencionando \"password\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-7fcc533217",
+    "category": "logs",
+    "name": ".log — \"failed login\"",
+    "template": "site:{DOMAIN} filetype:log \"failed login\"",
+    "description": "Localizar arquivos de log mencionando \"failed login\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-4113d4bbbd",
+    "category": "logs",
+    "name": "URL de logs — \"failed login\"",
+    "template": "site:{DOMAIN} inurl:log \"failed login\"",
+    "description": "Localizar páginas/URLs de log mencionando \"failed login\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-3532fc7e7a",
+    "category": "logs",
+    "name": ".log — \"traceback\"",
+    "template": "site:{DOMAIN} filetype:log \"traceback\"",
+    "description": "Localizar arquivos de log mencionando \"traceback\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-9f41e280b5",
+    "category": "logs",
+    "name": "URL de logs — \"traceback\"",
+    "template": "site:{DOMAIN} inurl:log \"traceback\"",
+    "description": "Localizar páginas/URLs de log mencionando \"traceback\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-d4e4effd7f",
+    "category": "logs",
+    "name": ".log — \"warning\"",
+    "template": "site:{DOMAIN} filetype:log \"warning\"",
+    "description": "Localizar arquivos de log mencionando \"warning\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-6c3b792114",
+    "category": "logs",
+    "name": "URL de logs — \"warning\"",
+    "template": "site:{DOMAIN} inurl:log \"warning\"",
+    "description": "Localizar páginas/URLs de log mencionando \"warning\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-d063573c5d",
+    "category": "logs",
+    "name": ".log — \"fatal\"",
+    "template": "site:{DOMAIN} filetype:log \"fatal\"",
+    "description": "Localizar arquivos de log mencionando \"fatal\".",
+    "severity": "MEDIUM",
+    "tags": [
+      "logs",
+      "keyword"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  },
+  {
+    "id": "LOGS-ad07672af3",
+    "category": "logs",
+    "name": "URL de logs — \"fatal\"",
+    "template": "site:{DOMAIN} inurl:log \"fatal\"",
+    "description": "Localizar páginas/URLs de log mencionando \"fatal\".",
+    "severity": "LOW",
+    "tags": [
+      "logs",
+      "inurl"
+    ],
+    "type": "generated",
+    "source": "built-in",
+    "active": true,
+    "evidence_type": "EXPOSURE_FOUND"
+  }
+]

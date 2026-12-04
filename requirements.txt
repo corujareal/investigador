@@ -1,0 +1,13 @@
+# Investigador — dependências Python
+#
+# Todas puras/leves de propósito: nenhuma exige compilação nativa nem
+# toolchains extras, para instalar sem atrito em Arch Linux, Debian/Ubuntu
+# (e derivados) e Termux.
+
+fastapi>=0.110,<1.0
+uvicorn>=0.27,<1.0
+httpx>=0.26,<1.0
+pydantic>=2.5,<3.0
+dnspython>=2.4,<3.0
+fpdf2>=2.7,<3.0
+python-multipart>=0.0.9
