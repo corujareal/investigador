@@ -6,17 +6,17 @@
 
 **Local OSINT & External Exposure Intelligence**
 
-![Version](https://img.shields.io/badge/version-2.6.0-C40233?style=for-the-badge&labelColor=101010)
-![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=EF365B)
-![FastAPI](https://img.shields.io/badge/FastAPI-101010?style=for-the-badge&logo=fastapi&logoColor=EF365B)
-![SQLite](https://img.shields.io/badge/SQLite-101010?style=for-the-badge&logo=sqlite&logoColor=EF365B)
-![Local](https://img.shields.io/badge/Local--first-C40233?style=for-the-badge&labelColor=101010)
+![Version](assets/hud-tech-version.svg)
+![Python](assets/hud-tech-python.svg)
+![FastAPI](assets/hud-tech-fastapi.svg)
+![SQLite](assets/hud-tech-sqlite.svg)
+![Local](assets/hud-tech-local.svg)
 
 **OBSERVE. CORRELATE. VERIFY.**
 
 [Visão geral](#visão-geral) · [Instalação](#instalação) · [Arquitetura](#arquitetura) · [Segurança](#segurança-e-privacidade) · [Testes](#testes) · [English](#english-guide)
 
-[![PORTUGUÊS](https://img.shields.io/badge/PORTUGU%C3%8AS-C40233?style=for-the-badge&labelColor=101014)](#visão-geral) [![ENGLISH](https://img.shields.io/badge/ENGLISH-C40233?style=for-the-badge&labelColor=101014)](#english-guide) [![PROFILE](https://img.shields.io/badge/PROFILE-C40233?style=for-the-badge&labelColor=101014)](https://github.com/corujareal)
+[![PORTUGUÊS](assets/hud-nav-pt.svg)](#visão-geral) [![ENGLISH](assets/hud-nav-en.svg)](#english-guide) [![PROFILE](assets/hud-nav-profile.svg)](https://github.com/corujareal)
 
 </div>
 
@@ -28,7 +28,9 @@
 
 ![Português — documentação](assets/section-pt.svg)
 
-## ![01](https://img.shields.io/badge/01-OVERVIEW-C40233?style=for-the-badge&labelColor=101010)
+## 01 // OVERVIEW
+
+![OVERVIEW](assets/hud-section-01.svg)
 
 ### Visão geral
 
@@ -46,7 +48,9 @@ O Investigador é uma aplicação web local para pesquisa OSINT, inventário de 
 
 Os módulos de consulta e revisão manual existentes devem ser usados somente para ativos autorizados e auditoria da própria exposição. A aplicação não transforma um indício em vulnerabilidade comprovada automaticamente.
 
-## ![02](https://img.shields.io/badge/02-SETUP-C40233?style=for-the-badge&labelColor=101010)
+## 02 // SETUP
+
+![SETUP](assets/hud-section-02.svg)
 
 ### Instalação
 
@@ -73,7 +77,9 @@ investigador --no-browser --port 9000
 
 A desinstalação usa `bash installer/uninstall.sh`; o script pergunta antes de excluir histórico e configurações. Faça backup dos dados relevantes.
 
-## ![03](https://img.shields.io/badge/03-ARCHITECTURE-C40233?style=for-the-badge&labelColor=101010)
+## 03 // ARCHITECTURE
+
+![ARCHITECTURE](assets/hud-section-03.svg)
 
 ### Arquitetura
 
@@ -115,7 +121,9 @@ Browser / SPA
 
 O instalador separa código (`~/.local/share/investigador/opt`) e dados (`~/.local/share/investigador/data`). A execução direta respeita as variáveis de configuração de diretório de dados existentes.
 
-## ![04](https://img.shields.io/badge/04-BOUNDARIES-C40233?style=for-the-badge&labelColor=101010)
+## 04 // BOUNDARIES
+
+![BOUNDARIES](assets/hud-section-04.svg)
 
 ### Segurança e privacidade
 
@@ -125,7 +133,9 @@ O instalador separa código (`~/.local/share/investigador/opt`) e dados (`~/.loc
 - Achados automáticos requerem revisão; ausência de resultados não prova ausência de exposição.
 - Antes de uma distribuição pública, revise as bases de consultas, os módulos de pesquisa de pessoas, dependências e credenciais, além das proteções de entrada e rede.
 
-## ![05](https://img.shields.io/badge/05-VALIDATION-C40233?style=for-the-badge&labelColor=101010)
+## 05 // VALIDATION
+
+![VALIDATION](assets/hud-section-05.svg)
 
 ### Testes
 
@@ -198,7 +208,9 @@ Install development dependencies and run the existing test suite with `python -m
 
 ---
 
-## ![06](https://img.shields.io/badge/06-IDENTITY-C40233?style=for-the-badge&labelColor=101010)
+## 06 // IDENTITY
+
+![IDENTITY](assets/hud-section-06.svg)
 
 <div align="center">
 
@@ -208,7 +220,7 @@ Propriedade de Tandai Security, conforme atribuição presente na versão origin
 
 [corujareal](https://github.com/corujareal) · [RavenEye](https://github.com/corujareal/Raven-Eye) · [NETSENTINEL](https://github.com/corujareal/NETSENTINEL)
 
-![EOF](https://img.shields.io/badge/CASE-CLOSED-C40233?style=for-the-badge&labelColor=101010)
+![EOF](assets/hud-tech-eof.svg)
 
 </div>
 
