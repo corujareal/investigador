@@ -27,3 +27,11 @@ settings.json
 .DS_Store
 build/
 dist/
+
+# Additional local tooling artifacts
+.mypy_cache/
+.ruff_cache/
+*.sqlite-*
+Thumbs.db
+*.swp
+*~
