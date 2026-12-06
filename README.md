@@ -224,6 +224,20 @@ Propriedade de Tandai Security, conforme atribuição presente na versão origin
 
 </div>
 
+---
+
+<div align="center">
+
+**SUPPORT // DEVELOPMENT**
+
+Apoie voluntariamente o desenvolvimento e a manutenção deste projeto. / Voluntarily support the development and maintenance of this project.
+
+[![LivePix — Support Development](https://img.shields.io/badge/LIVEPIX-SUPPORT_DEVELOPMENT-C40233?style=for-the-badge&labelColor=101014)](https://livepix.gg/corujareal)
+
+</div>
+
+---
+
 <div align="center">
 
 [![Coruja — Observe. Understand. Adapt.](assets/footer.svg)](https://github.com/corujareal)
