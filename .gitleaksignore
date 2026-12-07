@@ -1,0 +1,5 @@
+# Literal PGP header in a catalog template; verified at the original commit.
+05dd89d6f276028e8827152da5e2d739192d9467f268942d8c4c678e3f5be92c:app/data/dorks/cloud-secrets.json:private-key:134
+
+# Verified historical literal key header in the catalog generator.
+05dd89d6f276028e8827152da5e2d739192d9467f268942d8c4c678e3f5be92c:app/scripts/generate_dorks.py:private-key:393
