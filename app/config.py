@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import secrets
+import tempfile
 from pathlib import Path
 from typing import Any, Dict
 
@@ -64,8 +65,8 @@ DEFAULT_SETTINGS: Dict[str, Any] = {
 
 
 def ensure_dirs() -> None:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    LOG_DIR.mkdir(parents=True, exist_ok=True)
+    DATA_DIR.mkdir(mode=0o700, parents=True, exist_ok=True)
+    LOG_DIR.mkdir(mode=0o700, parents=True, exist_ok=True)
 
 
 def load_settings() -> Dict[str, Any]:
@@ -85,8 +86,14 @@ def load_settings() -> Dict[str, Any]:
 
 def save_settings(settings: Dict[str, Any]) -> None:
     ensure_dirs()
-    with open(SETTINGS_PATH, "w", encoding="utf-8") as fh:
-        json.dump(settings, fh, indent=2, ensure_ascii=False)
+    fd, temporary = tempfile.mkstemp(prefix=".settings-", dir=DATA_DIR)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            json.dump(settings, fh, indent=2, ensure_ascii=False)
+        os.replace(temporary, SETTINGS_PATH)
+    finally:
+        if os.path.exists(temporary):
+            os.unlink(temporary)
 
 
 def update_settings(partial: Dict[str, Any]) -> Dict[str, Any]:
